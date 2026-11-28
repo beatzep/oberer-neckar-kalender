@@ -2,7 +2,7 @@
   "verein": "HSG Oberer Neckar",
   "saison": "26/27",
   "saison_abgeschlossen": false,
-  "geholt_am": "2026-11-28T11:44:58",
+  "geholt_am": "2026-11-28T19:54:17",
   "teams": {
     "herren1": {
       "name": "Herren",
@@ -11,7 +11,7 @@
       "datei": "herren1.ics",
       "liga": "Männer Bezirksoberliga",
       "bereich": "Stuttgart-Rems-Murr",
-      "quelle_stand": "Letzte Änderung: So, 22.11.2026, 18:29h",
+      "quelle_stand": "Letzte Änderung: Sa, 28.11.2026, 20:07h",
       "spiele": [
         {
           "id": "9677971",
@@ -132,14 +132,14 @@
           "uhrzeit_bekannt": true,
           "heim": false,
           "gegner": "HT Heckengäu",
-          "tore_eigene": null,
-          "tore_gegner": null,
+          "tore_eigene": 32,
+          "tore_gegner": 39,
           "halle": "Rankbachhalle, Rankbachstraße 49, 71272 Renningen",
           "schiedsrichter": "Kühn",
           "sequence": 0,
-          "bericht_id": null,
-          "halbzeit_eigene": null,
-          "halbzeit_gegner": null
+          "bericht_id": "3567153",
+          "halbzeit_eigene": 18,
+          "halbzeit_gegner": 19
         },
         {
           "id": "9678246",
@@ -370,25 +370,25 @@
         {
           "platz": 1,
           "team": "HandballTeam Heckengäu",
-          "spiele": 9,
-          "siege": 8,
+          "spiele": 10,
+          "siege": 9,
           "unentschieden": 0,
           "niederlagen": 1,
-          "tore_geschossen": 285,
-          "tore_erhalten": 211,
-          "punkte_plus": 16,
+          "tore_geschossen": 324,
+          "tore_erhalten": 243,
+          "punkte_plus": 18,
           "punkte_minus": 2
         },
         {
           "platz": 2,
           "team": "SG Schorndorf 1846",
-          "spiele": 8,
-          "siege": 7,
+          "spiele": 9,
+          "siege": 8,
           "unentschieden": 1,
           "niederlagen": 0,
-          "tore_geschossen": 256,
-          "tore_erhalten": 202,
-          "punkte_plus": 15,
+          "tore_geschossen": 292,
+          "tore_erhalten": 230,
+          "punkte_plus": 17,
           "punkte_minus": 1
         },
         {
@@ -418,14 +418,14 @@
         {
           "platz": 5,
           "team": "HSG Oberer Neckar",
-          "spiele": 7,
+          "spiele": 8,
           "siege": 4,
           "unentschieden": 2,
-          "niederlagen": 1,
-          "tore_geschossen": 242,
-          "tore_erhalten": 216,
+          "niederlagen": 2,
+          "tore_geschossen": 274,
+          "tore_erhalten": 255,
           "punkte_plus": 10,
-          "punkte_minus": 4
+          "punkte_minus": 6
         },
         {
           "platz": 6,
@@ -478,14 +478,14 @@
         {
           "platz": 10,
           "team": "TSV Schmiden 1902 3",
-          "spiele": 9,
+          "spiele": 10,
           "siege": 1,
           "unentschieden": 1,
-          "niederlagen": 7,
-          "tore_geschossen": 268,
-          "tore_erhalten": 312,
+          "niederlagen": 8,
+          "tore_geschossen": 296,
+          "tore_erhalten": 348,
           "punkte_plus": 3,
-          "punkte_minus": 15
+          "punkte_minus": 17
         },
         {
           "platz": 11,
