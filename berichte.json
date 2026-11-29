@@ -12358,5 +12358,640 @@
    }
   ],
   "zuschauer": 100
+ },
+ "3570205": {
+  "ereignisse": [
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "49",
+    "s": 81,
+    "stand": [
+     1,
+     0
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Andrea Lindermayr",
+    "nr": "17",
+    "s": 123,
+    "stand": [
+     1,
+     1
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "4",
+    "s": 153,
+    "stand": [
+     2,
+     1
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Nikoletta Dovridou",
+    "nr": "8",
+    "s": 299,
+    "stand": [
+     2,
+     2
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "49",
+    "s": 307,
+    "stand": [
+     3,
+     2
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Nikoletta Dovridou",
+    "nr": "8",
+    "s": 464,
+    "stand": [
+     3,
+     3
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "49",
+    "s": 602,
+    "stand": [
+     4,
+     3
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Carina Janning",
+    "nr": "28",
+    "s": 632,
+    "stand": [
+     4,
+     4
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "9",
+    "s": 657,
+    "stand": [
+     5,
+     4
+    ]
+   },
+   {
+    "art": "siebenmeter_fehl",
+    "eigen": true,
+    "name": "Anne Zimmermann",
+    "nr": "3",
+    "s": 699
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "3",
+    "s": 708,
+    "stand": [
+     6,
+     4
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Carina Janning",
+    "nr": "28",
+    "s": 822,
+    "stand": [
+     6,
+     5
+    ]
+   },
+   {
+    "art": "zeitstrafe",
+    "eigen": true,
+    "name": "Carina Janning",
+    "nr": "28",
+    "s": 928
+   },
+   {
+    "art": "siebenmeter",
+    "eigen": false,
+    "nr": "2",
+    "s": 932,
+    "stand": [
+     7,
+     5
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Michelle Seybold",
+    "nr": "4",
+    "s": 975,
+    "stand": [
+     7,
+     6
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "4",
+    "s": 993,
+    "stand": [
+     8,
+     6
+    ]
+   },
+   {
+    "art": "auszeit",
+    "eigen": false,
+    "s": 1061
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Laura Eitler",
+    "nr": "10",
+    "s": 1140,
+    "stand": [
+     8,
+     7
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "9",
+    "s": 1172,
+    "stand": [
+     9,
+     7
+    ]
+   },
+   {
+    "art": "siebenmeter",
+    "eigen": true,
+    "name": "Andrea Lindermayr",
+    "nr": "17",
+    "s": 1324,
+    "stand": [
+     9,
+     8
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "13",
+    "s": 1430,
+    "stand": [
+     10,
+     8
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Nikoletta Dovridou",
+    "nr": "8",
+    "s": 1489,
+    "stand": [
+     10,
+     9
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "9",
+    "s": 1554,
+    "stand": [
+     11,
+     9
+    ]
+   },
+   {
+    "art": "zeitstrafe",
+    "eigen": true,
+    "name": "Laura Eitler",
+    "nr": "10",
+    "s": 1586
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Amelie Mischke",
+    "nr": "22",
+    "s": 1618,
+    "stand": [
+     11,
+     10
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "13",
+    "s": 1673,
+    "stand": [
+     12,
+     10
+    ]
+   },
+   {
+    "art": "auszeit",
+    "eigen": true,
+    "s": 1759
+   },
+   {
+    "art": "siebenmeter_fehl",
+    "eigen": true,
+    "name": "Andrea Lindermayr",
+    "nr": "17",
+    "s": 1800
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Michelle Seybold",
+    "nr": "4",
+    "s": 1841,
+    "stand": [
+     12,
+     11
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "49",
+    "s": 1865,
+    "stand": [
+     13,
+     11
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "6",
+    "s": 1924,
+    "stand": [
+     14,
+     11
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "17",
+    "s": 1968,
+    "stand": [
+     15,
+     11
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "49",
+    "s": 2004,
+    "stand": [
+     16,
+     11
+    ]
+   },
+   {
+    "art": "auszeit",
+    "eigen": true,
+    "s": 2005
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Amelie Mischke",
+    "nr": "22",
+    "s": 2026,
+    "stand": [
+     16,
+     12
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "2",
+    "s": 2088,
+    "stand": [
+     17,
+     12
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Anja Bifulco",
+    "nr": "5",
+    "s": 2203,
+    "stand": [
+     17,
+     13
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "13",
+    "s": 2249,
+    "stand": [
+     18,
+     13
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "2",
+    "s": 2328,
+    "stand": [
+     19,
+     13
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "2",
+    "s": 2472,
+    "stand": [
+     20,
+     13
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "4",
+    "s": 2540,
+    "stand": [
+     21,
+     13
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "4",
+    "s": 2657,
+    "stand": [
+     22,
+     13
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "13",
+    "s": 2870,
+    "stand": [
+     23,
+     13
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Andrea Lindermayr",
+    "nr": "17",
+    "s": 2894,
+    "stand": [
+     23,
+     14
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "13",
+    "s": 2904,
+    "stand": [
+     24,
+     14
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Anne Zimmermann",
+    "nr": "3",
+    "s": 2934,
+    "stand": [
+     24,
+     15
+    ]
+   },
+   {
+    "art": "auszeit",
+    "eigen": false,
+    "s": 2984
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "13",
+    "s": 3006,
+    "stand": [
+     25,
+     15
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Carina Janning",
+    "nr": "28",
+    "s": 3065,
+    "stand": [
+     25,
+     16
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "49",
+    "s": 3105,
+    "stand": [
+     26,
+     16
+    ]
+   },
+   {
+    "art": "zeitstrafe",
+    "eigen": true,
+    "name": "Anne Zimmermann",
+    "nr": "3",
+    "s": 3105
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "13",
+    "s": 3127,
+    "stand": [
+     27,
+     16
+    ]
+   },
+   {
+    "art": "siebenmeter",
+    "eigen": true,
+    "name": "Andrea Lindermayr",
+    "nr": "17",
+    "s": 3170,
+    "stand": [
+     27,
+     17
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Andrea Lindermayr",
+    "nr": "17",
+    "s": 3213,
+    "stand": [
+     27,
+     18
+    ]
+   },
+   {
+    "art": "auszeit",
+    "eigen": false,
+    "s": 3242
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "13",
+    "s": 3385,
+    "stand": [
+     28,
+     18
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Andrea Lindermayr",
+    "nr": "17",
+    "s": 3406,
+    "stand": [
+     28,
+     19
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "4",
+    "s": 3497,
+    "stand": [
+     29,
+     19
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "6",
+    "s": 3526,
+    "stand": [
+     30,
+     19
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Nikoletta Dovridou",
+    "nr": "8",
+    "s": 3548,
+    "stand": [
+     30,
+     20
+    ]
+   }
+  ],
+  "kader": [
+   {
+    "name": "Julia Hellmann",
+    "nr": "2"
+   },
+   {
+    "name": "Anne Zimmermann",
+    "nr": "3"
+   },
+   {
+    "name": "Michelle Seybold",
+    "nr": "4"
+   },
+   {
+    "name": "Anja Bifulco",
+    "nr": "5"
+   },
+   {
+    "name": "Pia Saschin",
+    "nr": "7"
+   },
+   {
+    "name": "Nikoletta Dovridou",
+    "nr": "8"
+   },
+   {
+    "name": "Laura Eitler",
+    "nr": "10"
+   },
+   {
+    "name": "Cheyenne Ruiz Lujan",
+    "nr": "16"
+   },
+   {
+    "name": "Andrea Lindermayr",
+    "nr": "17"
+   },
+   {
+    "name": "Ronja Schick",
+    "nr": "20"
+   },
+   {
+    "name": "Amelie Mischke",
+    "nr": "22"
+   },
+   {
+    "name": "Carina Janning",
+    "nr": "28"
+   }
+  ],
+  "zuschauer": 60
  }
 }

@@ -2,7 +2,7 @@
   "verein": "HSG Oberer Neckar",
   "saison": "26/27",
   "saison_abgeschlossen": false,
-  "geholt_am": "2026-11-29T11:56:47",
+  "geholt_am": "2026-11-29T20:23:48",
   "teams": {
     "herren1": {
       "name": "Herren",
@@ -521,7 +521,7 @@
       "datei": "herren2.ics",
       "liga": "Männer 3. Bezirksklasse",
       "bereich": "Stuttgart-Rems-Murr",
-      "quelle_stand": "Letzte Änderung: So, 22.11.2026, 16:25h",
+      "quelle_stand": "Letzte Änderung: So, 29.11.2026, 18:28h",
       "spiele": [
         {
           "id": "9680596",
@@ -776,14 +776,14 @@
         {
           "platz": 3,
           "team": "TSV Haubersbronn",
-          "spiele": 7,
+          "spiele": 8,
           "siege": 4,
           "unentschieden": 0,
-          "niederlagen": 3,
-          "tore_geschossen": 82,
-          "tore_erhalten": 124,
+          "niederlagen": 4,
+          "tore_geschossen": 105,
+          "tore_erhalten": 152,
           "punkte_plus": 8,
-          "punkte_minus": 6
+          "punkte_minus": 8
         },
         {
           "platz": 4,
@@ -799,6 +799,18 @@
         },
         {
           "platz": 5,
+          "team": "KSG Gerlingen",
+          "spiele": 8,
+          "siege": 4,
+          "unentschieden": 0,
+          "niederlagen": 4,
+          "tore_geschossen": 189,
+          "tore_erhalten": 202,
+          "punkte_plus": 8,
+          "punkte_minus": 8
+        },
+        {
+          "platz": 6,
           "team": "SV Remshalden 4",
           "spiele": 6,
           "siege": 3,
@@ -808,18 +820,6 @@
           "tore_erhalten": 133,
           "punkte_plus": 7,
           "punkte_minus": 5
-        },
-        {
-          "platz": 6,
-          "team": "KSG Gerlingen",
-          "spiele": 7,
-          "siege": 3,
-          "unentschieden": 0,
-          "niederlagen": 4,
-          "tore_geschossen": 161,
-          "tore_erhalten": 179,
-          "punkte_plus": 6,
-          "punkte_minus": 8
         },
         {
           "platz": 7,
@@ -855,7 +855,7 @@
       "datei": "damen.ics",
       "liga": "Frauen-Landesliga Staffel 2",
       "bereich": "Baden-Württembergischer Handball-Verband",
-      "quelle_stand": "Letzte Änderung: Sa, 21.11.2026, 19:32h",
+      "quelle_stand": "Letzte Änderung: So, 29.11.2026, 19:28h",
       "spiele": [
         {
           "id": "9419631",
@@ -944,14 +944,14 @@
           "uhrzeit_bekannt": true,
           "heim": false,
           "gegner": "SG Weissach",
-          "tore_eigene": null,
-          "tore_gegner": null,
+          "tore_eigene": 20,
+          "tore_gegner": 30,
           "halle": "Sporthalle beim Bildungszentrum, Aichholzhof, 71554 Weissach i.T-Unterweissach",
           "schiedsrichter": "Bühler,Zurek",
           "sequence": 0,
-          "bericht_id": null,
-          "halbzeit_eigene": null,
-          "halbzeit_gegner": null
+          "bericht_id": "3570205",
+          "halbzeit_eigene": 10,
+          "halbzeit_gegner": 12
         },
         {
           "id": "9419756",
@@ -1118,38 +1118,38 @@
         {
           "platz": 1,
           "team": "SF Schwaikheim 2",
-          "spiele": 6,
-          "siege": 6,
+          "spiele": 7,
+          "siege": 7,
           "unentschieden": 0,
           "niederlagen": 0,
-          "tore_geschossen": 164,
-          "tore_erhalten": 133,
-          "punkte_plus": 12,
+          "tore_geschossen": 190,
+          "tore_erhalten": 156,
+          "punkte_plus": 14,
           "punkte_minus": 0
         },
         {
           "platz": 2,
           "team": "SV Leonberg/Eltingen 2",
-          "spiele": 6,
-          "siege": 4,
+          "spiele": 7,
+          "siege": 5,
           "unentschieden": 0,
           "niederlagen": 2,
-          "tore_geschossen": 178,
-          "tore_erhalten": 160,
-          "punkte_plus": 8,
+          "tore_geschossen": 212,
+          "tore_erhalten": 190,
+          "punkte_plus": 10,
           "punkte_minus": 4
         },
         {
           "platz": 3,
           "team": "HC Oppenweiler/Backnang",
-          "spiele": 5,
+          "spiele": 6,
           "siege": 3,
           "unentschieden": 1,
-          "niederlagen": 1,
-          "tore_geschossen": 137,
-          "tore_erhalten": 131,
+          "niederlagen": 2,
+          "tore_geschossen": 160,
+          "tore_erhalten": 157,
           "punkte_plus": 7,
-          "punkte_minus": 3
+          "punkte_minus": 5
         },
         {
           "platz": 4,
@@ -1165,63 +1165,63 @@
         },
         {
           "platz": 5,
-          "team": "MTV Stuttgart",
-          "spiele": 6,
+          "team": "TSV Alfdorf/Lorch/Waldhausen",
+          "spiele": 5,
           "siege": 2,
           "unentschieden": 1,
-          "niederlagen": 3,
-          "tore_geschossen": 144,
-          "tore_erhalten": 145,
-          "punkte_plus": 5,
-          "punkte_minus": 7
-        },
-        {
-          "platz": 6,
-          "team": "TSV Alfdorf/Lorch/Waldhausen",
-          "spiele": 4,
-          "siege": 1,
-          "unentschieden": 1,
           "niederlagen": 2,
-          "tore_geschossen": 102,
-          "tore_erhalten": 108,
-          "punkte_plus": 3,
+          "tore_geschossen": 133,
+          "tore_erhalten": 130,
+          "punkte_plus": 5,
           "punkte_minus": 5
         },
         {
+          "platz": 6,
+          "team": "MTV Stuttgart",
+          "spiele": 7,
+          "siege": 2,
+          "unentschieden": 1,
+          "niederlagen": 4,
+          "tore_geschossen": 166,
+          "tore_erhalten": 176,
+          "punkte_plus": 5,
+          "punkte_minus": 9
+        },
+        {
           "platz": 7,
-          "team": "SV Fellbach",
-          "spiele": 4,
+          "team": "SG Weissach im Tal",
+          "spiele": 5,
           "siege": 1,
-          "unentschieden": 0,
+          "unentschieden": 1,
           "niederlagen": 3,
-          "tore_geschossen": 104,
-          "tore_erhalten": 118,
-          "punkte_plus": 2,
-          "punkte_minus": 6
+          "tore_geschossen": 138,
+          "tore_erhalten": 141,
+          "punkte_plus": 3,
+          "punkte_minus": 7
         },
         {
           "platz": 8,
-          "team": "SG Weissach im Tal",
-          "spiele": 4,
-          "siege": 0,
-          "unentschieden": 1,
-          "niederlagen": 3,
-          "tore_geschossen": 108,
-          "tore_erhalten": 121,
-          "punkte_plus": 1,
-          "punkte_minus": 7
+          "team": "SV Fellbach",
+          "spiele": 5,
+          "siege": 1,
+          "unentschieden": 0,
+          "niederlagen": 4,
+          "tore_geschossen": 134,
+          "tore_erhalten": 152,
+          "punkte_plus": 2,
+          "punkte_minus": 8
         },
         {
           "platz": 9,
           "team": "HSG Oberer Neckar",
-          "spiele": 5,
+          "spiele": 6,
           "siege": 0,
           "unentschieden": 1,
-          "niederlagen": 4,
-          "tore_geschossen": 113,
-          "tore_erhalten": 137,
+          "niederlagen": 5,
+          "tore_geschossen": 133,
+          "tore_erhalten": 167,
           "punkte_plus": 1,
-          "punkte_minus": 9
+          "punkte_minus": 11
         }
       ],
       "aenderungen": []
