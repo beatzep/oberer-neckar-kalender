@@ -2,7 +2,7 @@
   "verein": "HSG Oberer Neckar",
   "saison": "26/27",
   "saison_abgeschlossen": false,
-  "geholt_am": "2026-11-28T19:54:17",
+  "geholt_am": "2026-11-29T01:11:27",
   "teams": {
     "herren1": {
       "name": "Herren",
@@ -11,7 +11,7 @@
       "datei": "herren1.ics",
       "liga": "Männer Bezirksoberliga",
       "bereich": "Stuttgart-Rems-Murr",
-      "quelle_stand": "Letzte Änderung: Sa, 28.11.2026, 20:07h",
+      "quelle_stand": "Letzte Änderung: Sa, 28.11.2026, 21:33h",
       "spiele": [
         {
           "id": "9677971",
@@ -135,7 +135,7 @@
           "tore_eigene": 32,
           "tore_gegner": 39,
           "halle": "Rankbachhalle, Rankbachstraße 49, 71272 Renningen",
-          "schiedsrichter": "Kühn",
+          "schiedsrichter": "",
           "sequence": 0,
           "bericht_id": "3567153",
           "halbzeit_eigene": 18,
@@ -442,26 +442,26 @@
         {
           "platz": 7,
           "team": "1. Heubacher Handballverein",
-          "spiele": 7,
-          "siege": 3,
+          "spiele": 8,
+          "siege": 4,
           "unentschieden": 1,
           "niederlagen": 3,
-          "tore_geschossen": 193,
-          "tore_erhalten": 203,
-          "punkte_plus": 7,
+          "tore_geschossen": 214,
+          "tore_erhalten": 222,
+          "punkte_plus": 9,
           "punkte_minus": 7
         },
         {
           "platz": 8,
           "team": "HSG Bargau/Bettringen 2",
-          "spiele": 8,
+          "spiele": 9,
           "siege": 3,
           "unentschieden": 0,
-          "niederlagen": 5,
-          "tore_geschossen": 196,
-          "tore_erhalten": 229,
+          "niederlagen": 6,
+          "tore_geschossen": 215,
+          "tore_erhalten": 250,
           "punkte_plus": 6,
-          "punkte_minus": 10
+          "punkte_minus": 12
         },
         {
           "platz": 9,
