@@ -2,7 +2,7 @@
   "verein": "HSG Oberer Neckar",
   "saison": "26/27",
   "saison_abgeschlossen": false,
-  "geholt_am": "2026-12-01T21:04:48",
+  "geholt_am": "2026-12-03T02:16:58",
   "teams": {
     "herren1": {
       "name": "Herren",
@@ -734,15 +734,7 @@
           "punkte_minus": 0
         }
       ],
-      "aenderungen": [
-        "Spiel gegen HT Heckengäu 5 am Sa 23.01.27, 18:00 Uhr steht nicht mehr im Spielplan",
-        "Spiel gegen TSV Haubersb. am Sa 30.01.27, 20:00 Uhr steht nicht mehr im Spielplan",
-        "Spiel gegen TSF Welzheim 2 am Sa 13.02.27, 15:30 Uhr steht nicht mehr im Spielplan",
-        "Spiel gegen MTV Stuttgart 4 am Sa 20.02.27, 18:00 Uhr steht nicht mehr im Spielplan",
-        "Spiel gegen SV Remshalden 4 am Sa 06.03.27, 16:00 Uhr steht nicht mehr im Spielplan",
-        "Spiel gegen TSV Haubersb. am Sa 13.03.27, 19:00 Uhr steht nicht mehr im Spielplan",
-        "Spiel gegen KSG Gerlingen am So 21.03.27, 17:00 Uhr steht nicht mehr im Spielplan"
-      ]
+      "aenderungen": []
     },
     "damen": {
       "name": "Damen",
@@ -859,7 +851,7 @@
           "tore_eigene": null,
           "tore_gegner": null,
           "halle": "Flatow-Sporthalle, Gingener Straße 21, 70327 Stuttgart-Wangen",
-          "schiedsrichter": "",
+          "schiedsrichter": "Benkner,Meier",
           "sequence": 0,
           "bericht_id": null,
           "halbzeit_eigene": null,
