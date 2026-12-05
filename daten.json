@@ -2,7 +2,7 @@
   "verein": "HSG Oberer Neckar",
   "saison": "26/27",
   "saison_abgeschlossen": false,
-  "geholt_am": "2026-12-05T11:57:40",
+  "geholt_am": "2026-12-05T20:19:06",
   "teams": {
     "herren1": {
       "name": "Herren",
@@ -11,7 +11,7 @@
       "datei": "herren1.ics",
       "liga": "Männer Bezirksoberliga",
       "bereich": "Stuttgart-Rems-Murr",
-      "quelle_stand": "Letzte Änderung: Sa, 28.11.2026, 21:33h",
+      "quelle_stand": "Letzte Änderung: Sa, 05.12.2026, 20:31h",
       "spiele": [
         {
           "id": "9677971",
@@ -148,8 +148,8 @@
           "uhrzeit_bekannt": true,
           "heim": true,
           "gegner": "TSB Schw.Gmünd 2",
-          "tore_eigene": null,
-          "tore_gegner": null,
+          "tore_eigene": 32,
+          "tore_gegner": 32,
           "halle": "Flatow-Sporthalle, Gingener Straße 21, 70327 Stuttgart-Wangen",
           "schiedsrichter": "Hellerich",
           "sequence": 0,
@@ -369,6 +369,18 @@
       "tabelle": [
         {
           "platz": 1,
+          "team": "SG Schorndorf 1846",
+          "spiele": 10,
+          "siege": 9,
+          "unentschieden": 1,
+          "niederlagen": 0,
+          "tore_geschossen": 321,
+          "tore_erhalten": 257,
+          "punkte_plus": 19,
+          "punkte_minus": 1
+        },
+        {
+          "platz": 2,
           "team": "HandballTeam Heckengäu",
           "spiele": 10,
           "siege": 9,
@@ -380,40 +392,28 @@
           "punkte_minus": 2
         },
         {
-          "platz": 2,
-          "team": "SG Schorndorf 1846",
-          "spiele": 9,
-          "siege": 8,
-          "unentschieden": 1,
-          "niederlagen": 0,
-          "tore_geschossen": 292,
-          "tore_erhalten": 230,
-          "punkte_plus": 17,
-          "punkte_minus": 1
-        },
-        {
           "platz": 3,
           "team": "TV Oeffingen 1897 2",
-          "spiele": 8,
-          "siege": 5,
+          "spiele": 9,
+          "siege": 6,
           "unentschieden": 2,
           "niederlagen": 1,
-          "tore_geschossen": 258,
-          "tore_erhalten": 208,
-          "punkte_plus": 12,
+          "tore_geschossen": 297,
+          "tore_erhalten": 234,
+          "punkte_plus": 14,
           "punkte_minus": 4
         },
         {
           "platz": 4,
           "team": "TV Obertürkheim",
-          "spiele": 8,
+          "spiele": 9,
           "siege": 5,
           "unentschieden": 1,
-          "niederlagen": 2,
-          "tore_geschossen": 245,
-          "tore_erhalten": 219,
+          "niederlagen": 3,
+          "tore_geschossen": 272,
+          "tore_erhalten": 248,
           "punkte_plus": 11,
-          "punkte_minus": 5
+          "punkte_minus": 7
         },
         {
           "platz": 5,
@@ -502,14 +502,14 @@
         {
           "platz": 12,
           "team": "SV Remshalden 2",
-          "spiele": 7,
+          "spiele": 8,
           "siege": 0,
           "unentschieden": 0,
-          "niederlagen": 7,
-          "tore_geschossen": 191,
-          "tore_erhalten": 230,
+          "niederlagen": 8,
+          "tore_geschossen": 217,
+          "tore_erhalten": 269,
           "punkte_plus": 0,
-          "punkte_minus": 14
+          "punkte_minus": 16
         }
       ],
       "aenderungen": []
@@ -521,7 +521,7 @@
       "datei": "herren2.ics",
       "liga": "Männer 3. Bezirksklasse",
       "bereich": "Stuttgart-Rems-Murr",
-      "quelle_stand": "Letzte Änderung: So, 29.11.2026, 18:28h",
+      "quelle_stand": "Letzte Änderung: Sa, 05.12.2026, 20:27h",
       "spiele": [
         {
           "id": "9680596",
@@ -664,13 +664,13 @@
         {
           "platz": 3,
           "team": "SV Remshalden 4",
-          "spiele": 4,
-          "siege": 2,
+          "spiele": 5,
+          "siege": 3,
           "unentschieden": 0,
           "niederlagen": 2,
-          "tore_geschossen": 133,
-          "tore_erhalten": 102,
-          "punkte_plus": 4,
+          "tore_geschossen": 159,
+          "tore_erhalten": 124,
+          "punkte_plus": 6,
           "punkte_minus": 4
         },
         {
@@ -687,18 +687,6 @@
         },
         {
           "platz": 5,
-          "team": "TSV Haubersbronn",
-          "spiele": 6,
-          "siege": 2,
-          "unentschieden": 0,
-          "niederlagen": 4,
-          "tore_geschossen": 105,
-          "tore_erhalten": 152,
-          "punkte_plus": 4,
-          "punkte_minus": 8
-        },
-        {
-          "platz": 6,
           "team": "MTV Stuttgart 4",
           "spiele": 6,
           "siege": 2,
@@ -710,7 +698,7 @@
           "punkte_minus": 8
         },
         {
-          "platz": 7,
+          "platz": 6,
           "team": "KSG Gerlingen",
           "spiele": 6,
           "siege": 2,
@@ -720,6 +708,18 @@
           "tore_erhalten": 167,
           "punkte_plus": 4,
           "punkte_minus": 8
+        },
+        {
+          "platz": 7,
+          "team": "TSV Haubersbronn",
+          "spiele": 7,
+          "siege": 2,
+          "unentschieden": 0,
+          "niederlagen": 5,
+          "tore_geschossen": 127,
+          "tore_erhalten": 178,
+          "punkte_plus": 4,
+          "punkte_minus": 10
         },
         {
           "platz": 8,
@@ -743,7 +743,7 @@
       "datei": "damen.ics",
       "liga": "Frauen-Landesliga Staffel 2",
       "bereich": "Baden-Württembergischer Handball-Verband",
-      "quelle_stand": "Letzte Änderung: So, 29.11.2026, 19:28h",
+      "quelle_stand": "Letzte Änderung: Sa, 05.12.2026, 19:46h",
       "spiele": [
         {
           "id": "9419631",
@@ -848,14 +848,14 @@
           "uhrzeit_bekannt": true,
           "heim": true,
           "gegner": "SG Weinstadt 2",
-          "tore_eigene": null,
-          "tore_gegner": null,
+          "tore_eigene": 25,
+          "tore_gegner": 33,
           "halle": "Flatow-Sporthalle, Gingener Straße 21, 70327 Stuttgart-Wangen",
           "schiedsrichter": "Benkner,Meier",
           "sequence": 0,
-          "bericht_id": null,
-          "halbzeit_eigene": null,
-          "halbzeit_gegner": null
+          "bericht_id": "3573861",
+          "halbzeit_eigene": 12,
+          "halbzeit_gegner": 16
         },
         {
           "id": "9419606",
@@ -1029,6 +1029,18 @@
         },
         {
           "platz": 3,
+          "team": "SG Weinstadt 2",
+          "spiele": 7,
+          "siege": 4,
+          "unentschieden": 1,
+          "niederlagen": 2,
+          "tore_geschossen": 198,
+          "tore_erhalten": 187,
+          "punkte_plus": 9,
+          "punkte_minus": 5
+        },
+        {
+          "platz": 4,
           "team": "HC Oppenweiler/Backnang",
           "spiele": 6,
           "siege": 3,
@@ -1036,18 +1048,6 @@
           "niederlagen": 2,
           "tore_geschossen": 160,
           "tore_erhalten": 157,
-          "punkte_plus": 7,
-          "punkte_minus": 5
-        },
-        {
-          "platz": 4,
-          "team": "SG Weinstadt 2",
-          "spiele": 6,
-          "siege": 3,
-          "unentschieden": 1,
-          "niederlagen": 2,
-          "tore_geschossen": 165,
-          "tore_erhalten": 162,
           "punkte_plus": 7,
           "punkte_minus": 5
         },
@@ -1102,14 +1102,14 @@
         {
           "platz": 9,
           "team": "HSG Oberer Neckar",
-          "spiele": 6,
+          "spiele": 7,
           "siege": 0,
           "unentschieden": 1,
-          "niederlagen": 5,
-          "tore_geschossen": 133,
-          "tore_erhalten": 167,
+          "niederlagen": 6,
+          "tore_geschossen": 158,
+          "tore_erhalten": 200,
           "punkte_plus": 1,
-          "punkte_minus": 11
+          "punkte_minus": 13
         }
       ],
       "aenderungen": []

@@ -12993,5 +12993,822 @@
    }
   ],
   "zuschauer": 60
+ },
+ "3573861": {
+  "ereignisse": [
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "55",
+    "s": 51,
+    "stand": [
+     0,
+     1
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "18",
+    "s": 167,
+    "stand": [
+     0,
+     2
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Andrea Lindermayr",
+    "nr": "17",
+    "s": 227,
+    "stand": [
+     1,
+     2
+    ]
+   },
+   {
+    "art": "verwarnung",
+    "eigen": true,
+    "name": "Laura Eitler",
+    "nr": "10",
+    "s": 245
+   },
+   {
+    "art": "verwarnung",
+    "eigen": true,
+    "name": "Michelle Seybold",
+    "nr": "4",
+    "s": 286
+   },
+   {
+    "art": "siebenmeter_fehl",
+    "eigen": false,
+    "nr": "55",
+    "s": 295
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "14",
+    "s": 331,
+    "stand": [
+     1,
+     3
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Michelle Seybold",
+    "nr": "4",
+    "s": 377,
+    "stand": [
+     2,
+     3
+    ]
+   },
+   {
+    "art": "zeitstrafe",
+    "eigen": true,
+    "name": "Andrea Lindermayr",
+    "nr": "17",
+    "s": 400
+   },
+   {
+    "art": "siebenmeter",
+    "eigen": false,
+    "nr": "55",
+    "s": 402,
+    "stand": [
+     2,
+     4
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Anne Zimmermann",
+    "nr": "3",
+    "s": 434,
+    "stand": [
+     3,
+     4
+    ]
+   },
+   {
+    "art": "verwarnung",
+    "eigen": false,
+    "nr": "19",
+    "s": 446
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "11",
+    "s": 472,
+    "stand": [
+     3,
+     5
+    ]
+   },
+   {
+    "art": "verwarnung",
+    "eigen": false,
+    "nr": "14",
+    "s": 506
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Amelie Mischke",
+    "nr": "22",
+    "s": 580,
+    "stand": [
+     4,
+     5
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "55",
+    "s": 589,
+    "stand": [
+     4,
+     6
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Nikoletta Dovridou",
+    "nr": "8",
+    "s": 612,
+    "stand": [
+     5,
+     6
+    ]
+   },
+   {
+    "art": "verwarnung",
+    "eigen": true,
+    "name": "Anne Zimmermann",
+    "nr": "3",
+    "s": 625
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "19",
+    "s": 642,
+    "stand": [
+     5,
+     7
+    ]
+   },
+   {
+    "art": "siebenmeter_fehl",
+    "eigen": false,
+    "nr": "55",
+    "s": 796
+   },
+   {
+    "art": "disqualifikation",
+    "eigen": true,
+    "name": "Laura Eitler",
+    "nr": "10",
+    "s": 847
+   },
+   {
+    "art": "siebenmeter_fehl",
+    "eigen": false,
+    "nr": "8",
+    "s": 851
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "27",
+    "s": 897,
+    "stand": [
+     5,
+     8
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "11",
+    "s": 946,
+    "stand": [
+     5,
+     9
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Pia Saschin",
+    "nr": "7",
+    "s": 969,
+    "stand": [
+     6,
+     9
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "11",
+    "s": 992,
+    "stand": [
+     6,
+     10
+    ]
+   },
+   {
+    "art": "auszeit",
+    "eigen": true,
+    "s": 1023
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Julia Hellmann",
+    "nr": "2",
+    "s": 1081,
+    "stand": [
+     7,
+     10
+    ]
+   },
+   {
+    "art": "verwarnung",
+    "eigen": false,
+    "nr": "78",
+    "s": 1115
+   },
+   {
+    "art": "siebenmeter",
+    "eigen": false,
+    "nr": "8",
+    "s": 1136,
+    "stand": [
+     7,
+     11
+    ]
+   },
+   {
+    "art": "siebenmeter",
+    "eigen": true,
+    "name": "Anne Zimmermann",
+    "nr": "3",
+    "s": 1222,
+    "stand": [
+     8,
+     11
+    ]
+   },
+   {
+    "art": "auszeit",
+    "eigen": false,
+    "s": 1266
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "66",
+    "s": 1397,
+    "stand": [
+     8,
+     12
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Anne Zimmermann",
+    "nr": "3",
+    "s": 1461,
+    "stand": [
+     9,
+     12
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "14",
+    "s": 1536,
+    "stand": [
+     9,
+     13
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Julia Hellmann",
+    "nr": "2",
+    "s": 1570,
+    "stand": [
+     10,
+     13
+    ]
+   },
+   {
+    "art": "zeitstrafe",
+    "eigen": true,
+    "name": "Katrin Mischke",
+    "nr": "14",
+    "s": 1614
+   },
+   {
+    "art": "siebenmeter",
+    "eigen": false,
+    "nr": "8",
+    "s": 1617,
+    "stand": [
+     10,
+     14
+    ]
+   },
+   {
+    "art": "zeitstrafe",
+    "eigen": true,
+    "name": "Anja Bifulco",
+    "nr": "5",
+    "s": 1669
+   },
+   {
+    "art": "siebenmeter",
+    "eigen": true,
+    "name": "Michelle Seybold",
+    "nr": "4",
+    "s": 1761,
+    "stand": [
+     11,
+     14
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "8",
+    "s": 1774,
+    "stand": [
+     11,
+     15
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "23",
+    "s": 1793,
+    "stand": [
+     11,
+     16
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Katrin Mischke",
+    "nr": "14",
+    "s": 1800,
+    "stand": [
+     12,
+     16
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "55",
+    "s": 1886,
+    "stand": [
+     12,
+     17
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Katrin Mischke",
+    "nr": "14",
+    "s": 1956,
+    "stand": [
+     13,
+     17
+    ]
+   },
+   {
+    "art": "zeitstrafe",
+    "eigen": false,
+    "nr": "14",
+    "s": 1965
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Anne Zimmermann",
+    "nr": "3",
+    "s": 2022,
+    "stand": [
+     14,
+     17
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "8",
+    "s": 2035,
+    "stand": [
+     14,
+     18
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "19",
+    "s": 2064,
+    "stand": [
+     14,
+     19
+    ]
+   },
+   {
+    "art": "zeitstrafe",
+    "eigen": false,
+    "nr": "18",
+    "s": 2082
+   },
+   {
+    "art": "siebenmeter",
+    "eigen": true,
+    "name": "Anne Zimmermann",
+    "nr": "3",
+    "s": 2085,
+    "stand": [
+     15,
+     19
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Ronja Schick",
+    "nr": "20",
+    "s": 2125,
+    "stand": [
+     16,
+     19
+    ]
+   },
+   {
+    "art": "siebenmeter",
+    "eigen": true,
+    "name": "Anne Zimmermann",
+    "nr": "3",
+    "s": 2239,
+    "stand": [
+     17,
+     19
+    ]
+   },
+   {
+    "art": "auszeit",
+    "eigen": false,
+    "s": 2243
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "55",
+    "s": 2307,
+    "stand": [
+     17,
+     20
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Anne Zimmermann",
+    "nr": "3",
+    "s": 2369,
+    "stand": [
+     18,
+     20
+    ]
+   },
+   {
+    "art": "zeitstrafe",
+    "eigen": true,
+    "name": "Amelie Mischke",
+    "nr": "22",
+    "s": 2409
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "18",
+    "s": 2424,
+    "stand": [
+     18,
+     21
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "19",
+    "s": 2497,
+    "stand": [
+     18,
+     22
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "55",
+    "s": 2572,
+    "stand": [
+     18,
+     23
+    ]
+   },
+   {
+    "art": "zeitstrafe",
+    "eigen": false,
+    "nr": "18",
+    "s": 2585
+   },
+   {
+    "art": "siebenmeter_fehl",
+    "eigen": true,
+    "name": "Anne Zimmermann",
+    "nr": "3",
+    "s": 2590
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "23",
+    "s": 2622,
+    "stand": [
+     18,
+     24
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Pia Saschin",
+    "nr": "7",
+    "s": 2651,
+    "stand": [
+     19,
+     24
+    ]
+   },
+   {
+    "art": "siebenmeter",
+    "eigen": false,
+    "nr": "8",
+    "s": 2693,
+    "stand": [
+     19,
+     25
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Pia Saschin",
+    "nr": "7",
+    "s": 2723,
+    "stand": [
+     20,
+     25
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Ronja Schick",
+    "nr": "20",
+    "s": 2766,
+    "stand": [
+     21,
+     25
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "78",
+    "s": 2833,
+    "stand": [
+     21,
+     26
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "23",
+    "s": 3021,
+    "stand": [
+     21,
+     27
+    ]
+   },
+   {
+    "art": "auszeit",
+    "eigen": true,
+    "s": 3021
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Ronja Schick",
+    "nr": "20",
+    "s": 3045,
+    "stand": [
+     22,
+     27
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "8",
+    "s": 3088,
+    "stand": [
+     22,
+     28
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "78",
+    "s": 3167,
+    "stand": [
+     22,
+     29
+    ]
+   },
+   {
+    "art": "zeitstrafe",
+    "eigen": true,
+    "name": "Amelie Mischke",
+    "nr": "22",
+    "s": 3176
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "55",
+    "s": 3216,
+    "stand": [
+     22,
+     30
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "78",
+    "s": 3327,
+    "stand": [
+     22,
+     31
+    ]
+   },
+   {
+    "art": "auszeit",
+    "eigen": true,
+    "s": 3373
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Anne Zimmermann",
+    "nr": "3",
+    "s": 3394,
+    "stand": [
+     23,
+     31
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Anne Zimmermann",
+    "nr": "3",
+    "s": 3431,
+    "stand": [
+     24,
+     31
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "78",
+    "s": 3560,
+    "stand": [
+     24,
+     32
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Ronja Schick",
+    "nr": "20",
+    "s": 3580,
+    "stand": [
+     25,
+     32
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "78",
+    "s": 3593,
+    "stand": [
+     25,
+     33
+    ]
+   }
+  ],
+  "kader": [
+   {
+    "name": "Julia Hellmann",
+    "nr": "2"
+   },
+   {
+    "name": "Anne Zimmermann",
+    "nr": "3"
+   },
+   {
+    "name": "Michelle Seybold",
+    "nr": "4"
+   },
+   {
+    "name": "Anja Bifulco",
+    "nr": "5"
+   },
+   {
+    "name": "Pia Saschin",
+    "nr": "7"
+   },
+   {
+    "name": "Nikoletta Dovridou",
+    "nr": "8"
+   },
+   {
+    "name": "Laura Eitler",
+    "nr": "10"
+   },
+   {
+    "name": "Petra Wagner",
+    "nr": "13"
+   },
+   {
+    "name": "Katrin Mischke",
+    "nr": "14"
+   },
+   {
+    "name": "Katja Koch",
+    "nr": "15"
+   },
+   {
+    "name": "Saskia Rittner",
+    "nr": "16"
+   },
+   {
+    "name": "Andrea Lindermayr",
+    "nr": "17"
+   },
+   {
+    "name": "Ronja Schick",
+    "nr": "20"
+   },
+   {
+    "name": "Amelie Mischke",
+    "nr": "22"
+   }
+  ],
+  "zuschauer": 75
  }
 }
