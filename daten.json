@@ -2,7 +2,7 @@
   "verein": "HSG Oberer Neckar",
   "saison": "26/27",
   "saison_abgeschlossen": false,
-  "geholt_am": "2026-12-05T20:19:06",
+  "geholt_am": "2026-12-06T02:14:09",
   "teams": {
     "herren1": {
       "name": "Herren",
@@ -11,7 +11,7 @@
       "datei": "herren1.ics",
       "liga": "Männer Bezirksoberliga",
       "bereich": "Stuttgart-Rems-Murr",
-      "quelle_stand": "Letzte Änderung: Sa, 05.12.2026, 20:31h",
+      "quelle_stand": "Letzte Änderung: Sa, 05.12.2026, 21:30h",
       "spiele": [
         {
           "id": "9677971",
@@ -148,14 +148,14 @@
           "uhrzeit_bekannt": true,
           "heim": true,
           "gegner": "TSB Schw.Gmünd 2",
-          "tore_eigene": 32,
-          "tore_gegner": 32,
+          "tore_eigene": 33,
+          "tore_gegner": 33,
           "halle": "Flatow-Sporthalle, Gingener Straße 21, 70327 Stuttgart-Wangen",
-          "schiedsrichter": "Hellerich",
+          "schiedsrichter": "",
           "sequence": 0,
-          "bericht_id": null,
-          "halbzeit_eigene": null,
-          "halbzeit_gegner": null
+          "bericht_id": "3574233",
+          "halbzeit_eigene": 16,
+          "halbzeit_gegner": 13
         },
         {
           "id": "9678261",
@@ -418,14 +418,14 @@
         {
           "platz": 5,
           "team": "HSG Oberer Neckar",
-          "spiele": 8,
+          "spiele": 9,
           "siege": 4,
-          "unentschieden": 2,
+          "unentschieden": 3,
           "niederlagen": 2,
-          "tore_geschossen": 274,
-          "tore_erhalten": 255,
-          "punkte_plus": 10,
-          "punkte_minus": 6
+          "tore_geschossen": 307,
+          "tore_erhalten": 288,
+          "punkte_plus": 11,
+          "punkte_minus": 7
         },
         {
           "platz": 6,
@@ -453,6 +453,18 @@
         },
         {
           "platz": 8,
+          "team": "TSB Schwäbisch Gmünd 2",
+          "spiele": 10,
+          "siege": 3,
+          "unentschieden": 1,
+          "niederlagen": 6,
+          "tore_geschossen": 257,
+          "tore_erhalten": 293,
+          "punkte_plus": 7,
+          "punkte_minus": 13
+        },
+        {
+          "platz": 9,
           "team": "HSG Bargau/Bettringen 2",
           "spiele": 9,
           "siege": 3,
@@ -460,18 +472,6 @@
           "niederlagen": 6,
           "tore_geschossen": 215,
           "tore_erhalten": 250,
-          "punkte_plus": 6,
-          "punkte_minus": 12
-        },
-        {
-          "platz": 9,
-          "team": "TSB Schwäbisch Gmünd 2",
-          "spiele": 9,
-          "siege": 3,
-          "unentschieden": 0,
-          "niederlagen": 6,
-          "tore_geschossen": 224,
-          "tore_erhalten": 260,
           "punkte_plus": 6,
           "punkte_minus": 12
         },
@@ -743,7 +743,7 @@
       "datei": "damen.ics",
       "liga": "Frauen-Landesliga Staffel 2",
       "bereich": "Baden-Württembergischer Handball-Verband",
-      "quelle_stand": "Letzte Änderung: Sa, 05.12.2026, 19:46h",
+      "quelle_stand": "Letzte Änderung: Sa, 05.12.2026, 21:31h",
       "spiele": [
         {
           "id": "9419631",
@@ -851,7 +851,7 @@
           "tore_eigene": 25,
           "tore_gegner": 33,
           "halle": "Flatow-Sporthalle, Gingener Straße 21, 70327 Stuttgart-Wangen",
-          "schiedsrichter": "Benkner,Meier",
+          "schiedsrichter": "",
           "sequence": 0,
           "bericht_id": "3573861",
           "halbzeit_eigene": 12,
@@ -1053,6 +1053,18 @@
         },
         {
           "platz": 5,
+          "team": "MTV Stuttgart",
+          "spiele": 8,
+          "siege": 3,
+          "unentschieden": 1,
+          "niederlagen": 4,
+          "tore_geschossen": 193,
+          "tore_erhalten": 200,
+          "punkte_plus": 7,
+          "punkte_minus": 9
+        },
+        {
+          "platz": 6,
           "team": "TSV Alfdorf/Lorch/Waldhausen",
           "spiele": 5,
           "siege": 2,
@@ -1062,18 +1074,6 @@
           "tore_erhalten": 130,
           "punkte_plus": 5,
           "punkte_minus": 5
-        },
-        {
-          "platz": 6,
-          "team": "MTV Stuttgart",
-          "spiele": 7,
-          "siege": 2,
-          "unentschieden": 1,
-          "niederlagen": 4,
-          "tore_geschossen": 166,
-          "tore_erhalten": 176,
-          "punkte_plus": 5,
-          "punkte_minus": 9
         },
         {
           "platz": 7,
@@ -1090,14 +1090,14 @@
         {
           "platz": 8,
           "team": "SV Fellbach",
-          "spiele": 5,
+          "spiele": 6,
           "siege": 1,
           "unentschieden": 0,
-          "niederlagen": 4,
-          "tore_geschossen": 134,
-          "tore_erhalten": 152,
+          "niederlagen": 5,
+          "tore_geschossen": 158,
+          "tore_erhalten": 179,
           "punkte_plus": 2,
-          "punkte_minus": 8
+          "punkte_minus": 10
         },
         {
           "platz": 9,
