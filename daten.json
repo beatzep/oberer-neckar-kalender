@@ -2,7 +2,7 @@
   "verein": "HSG Oberer Neckar",
   "saison": "26/27",
   "saison_abgeschlossen": false,
-  "geholt_am": "2026-12-06T11:54:28",
+  "geholt_am": "2026-12-06T20:20:50",
   "teams": {
     "herren1": {
       "name": "Herren",
@@ -11,7 +11,7 @@
       "datei": "herren1.ics",
       "liga": "Männer Bezirksoberliga",
       "bereich": "Stuttgart-Rems-Murr",
-      "quelle_stand": "Letzte Änderung: Sa, 05.12.2026, 21:30h",
+      "quelle_stand": "Letzte Änderung: So, 06.12.2026, 18:25h",
       "spiele": [
         {
           "id": "9677971",
@@ -369,6 +369,18 @@
       "tabelle": [
         {
           "platz": 1,
+          "team": "HandballTeam Heckengäu",
+          "spiele": 11,
+          "siege": 10,
+          "unentschieden": 0,
+          "niederlagen": 1,
+          "tore_geschossen": 356,
+          "tore_erhalten": 269,
+          "punkte_plus": 20,
+          "punkte_minus": 2
+        },
+        {
+          "platz": 2,
           "team": "SG Schorndorf 1846",
           "spiele": 10,
           "siege": 9,
@@ -378,18 +390,6 @@
           "tore_erhalten": 257,
           "punkte_plus": 19,
           "punkte_minus": 1
-        },
-        {
-          "platz": 2,
-          "team": "HandballTeam Heckengäu",
-          "spiele": 10,
-          "siege": 9,
-          "unentschieden": 0,
-          "niederlagen": 1,
-          "tore_geschossen": 324,
-          "tore_erhalten": 243,
-          "punkte_plus": 18,
-          "punkte_minus": 2
         },
         {
           "platz": 3,
@@ -430,14 +430,14 @@
         {
           "platz": 6,
           "team": "SF Schwaikheim 2",
-          "spiele": 9,
+          "spiele": 10,
           "siege": 4,
           "unentschieden": 2,
-          "niederlagen": 3,
-          "tore_geschossen": 252,
-          "tore_erhalten": 242,
+          "niederlagen": 4,
+          "tore_geschossen": 278,
+          "tore_erhalten": 274,
           "punkte_plus": 10,
-          "punkte_minus": 8
+          "punkte_minus": 10
         },
         {
           "platz": 7,
@@ -466,25 +466,25 @@
         {
           "platz": 9,
           "team": "HSG Bargau/Bettringen 2",
-          "spiele": 9,
+          "spiele": 10,
           "siege": 3,
           "unentschieden": 0,
-          "niederlagen": 6,
-          "tore_geschossen": 215,
-          "tore_erhalten": 250,
+          "niederlagen": 7,
+          "tore_geschossen": 249,
+          "tore_erhalten": 285,
           "punkte_plus": 6,
-          "punkte_minus": 12
+          "punkte_minus": 14
         },
         {
           "platz": 10,
           "team": "TSV Schmiden 1902 3",
-          "spiele": 10,
-          "siege": 1,
+          "spiele": 11,
+          "siege": 2,
           "unentschieden": 1,
           "niederlagen": 8,
-          "tore_geschossen": 296,
-          "tore_erhalten": 348,
-          "punkte_plus": 3,
+          "tore_geschossen": 331,
+          "tore_erhalten": 382,
+          "punkte_plus": 5,
           "punkte_minus": 17
         },
         {
@@ -743,7 +743,7 @@
       "datei": "damen.ics",
       "liga": "Frauen-Landesliga Staffel 2",
       "bereich": "Baden-Württembergischer Handball-Verband",
-      "quelle_stand": "Letzte Änderung: Sa, 05.12.2026, 21:31h",
+      "quelle_stand": "Letzte Änderung: So, 06.12.2026, 17:24h",
       "spiele": [
         {
           "id": "9419631",
@@ -1041,6 +1041,18 @@
         },
         {
           "platz": 4,
+          "team": "TSV Alfdorf/Lorch/Waldhausen",
+          "spiele": 6,
+          "siege": 3,
+          "unentschieden": 1,
+          "niederlagen": 2,
+          "tore_geschossen": 170,
+          "tore_erhalten": 159,
+          "punkte_plus": 7,
+          "punkte_minus": 5
+        },
+        {
+          "platz": null,
           "team": "HC Oppenweiler/Backnang",
           "spiele": 6,
           "siege": 3,
@@ -1052,7 +1064,7 @@
           "punkte_minus": 5
         },
         {
-          "platz": 5,
+          "platz": 6,
           "team": "MTV Stuttgart",
           "spiele": 8,
           "siege": 3,
@@ -1064,28 +1076,16 @@
           "punkte_minus": 9
         },
         {
-          "platz": 6,
-          "team": "TSV Alfdorf/Lorch/Waldhausen",
-          "spiele": 5,
-          "siege": 2,
-          "unentschieden": 1,
-          "niederlagen": 2,
-          "tore_geschossen": 133,
-          "tore_erhalten": 130,
-          "punkte_plus": 5,
-          "punkte_minus": 5
-        },
-        {
           "platz": 7,
           "team": "SG Weissach im Tal",
-          "spiele": 5,
+          "spiele": 6,
           "siege": 1,
           "unentschieden": 1,
-          "niederlagen": 3,
-          "tore_geschossen": 138,
-          "tore_erhalten": 141,
+          "niederlagen": 4,
+          "tore_geschossen": 167,
+          "tore_erhalten": 178,
           "punkte_plus": 3,
-          "punkte_minus": 7
+          "punkte_minus": 9
         },
         {
           "platz": 8,
