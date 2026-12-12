@@ -2,7 +2,7 @@
   "verein": "HSG Oberer Neckar",
   "saison": "26/27",
   "saison_abgeschlossen": false,
-  "geholt_am": "2026-12-11T19:34:04",
+  "geholt_am": "2026-12-12T18:13:09",
   "teams": {
     "herren1": {
       "name": "Herren",
@@ -11,7 +11,7 @@
       "datei": "herren1.ics",
       "liga": "Männer Bezirksoberliga",
       "bereich": "Stuttgart-Rems-Murr",
-      "quelle_stand": "Letzte Änderung: So, 06.12.2026, 18:25h",
+      "quelle_stand": "Letzte Änderung: Sa, 12.12.2026, 18:23h",
       "spiele": [
         {
           "id": "9677971",
@@ -164,14 +164,14 @@
           "uhrzeit_bekannt": true,
           "heim": false,
           "gegner": "SV Remshalden 2",
-          "tore_eigene": null,
-          "tore_gegner": null,
+          "tore_eigene": 38,
+          "tore_gegner": 32,
           "halle": "Stegwiesenhalle, Stegwiesenweg 1, 73630 Remshalden-Geradstetten",
           "schiedsrichter": "Obrock",
           "sequence": 0,
-          "bericht_id": null,
-          "halbzeit_eigene": null,
-          "halbzeit_gegner": null
+          "bericht_id": "3579713",
+          "halbzeit_eigene": 19,
+          "halbzeit_gegner": 13
         },
         {
           "id": "9678286",
@@ -183,7 +183,7 @@
           "tore_eigene": null,
           "tore_gegner": null,
           "halle": "Sporthalle Grauhalde, Rehhaldenweg 10, 73614 Schorndorf",
-          "schiedsrichter": "",
+          "schiedsrichter": "Sonn",
           "sequence": 0,
           "bericht_id": null,
           "halbzeit_eigene": null,
@@ -405,6 +405,18 @@
         },
         {
           "platz": 4,
+          "team": "HSG Oberer Neckar",
+          "spiele": 10,
+          "siege": 5,
+          "unentschieden": 3,
+          "niederlagen": 2,
+          "tore_geschossen": 345,
+          "tore_erhalten": 320,
+          "punkte_plus": 13,
+          "punkte_minus": 7
+        },
+        {
+          "platz": 5,
           "team": "TV Obertürkheim",
           "spiele": 9,
           "siege": 5,
@@ -412,18 +424,6 @@
           "niederlagen": 3,
           "tore_geschossen": 272,
           "tore_erhalten": 248,
-          "punkte_plus": 11,
-          "punkte_minus": 7
-        },
-        {
-          "platz": 5,
-          "team": "HSG Oberer Neckar",
-          "spiele": 9,
-          "siege": 4,
-          "unentschieden": 3,
-          "niederlagen": 2,
-          "tore_geschossen": 307,
-          "tore_erhalten": 288,
           "punkte_plus": 11,
           "punkte_minus": 7
         },
@@ -502,14 +502,14 @@
         {
           "platz": 12,
           "team": "SV Remshalden 2",
-          "spiele": 8,
+          "spiele": 9,
           "siege": 0,
           "unentschieden": 0,
-          "niederlagen": 8,
-          "tore_geschossen": 217,
-          "tore_erhalten": 269,
+          "niederlagen": 9,
+          "tore_geschossen": 249,
+          "tore_erhalten": 307,
           "punkte_plus": 0,
-          "punkte_minus": 16
+          "punkte_minus": 18
         }
       ],
       "aenderungen": []
@@ -521,7 +521,7 @@
       "datei": "herren2.ics",
       "liga": "Männer 3. Bezirksklasse",
       "bereich": "Stuttgart-Rems-Murr",
-      "quelle_stand": "Letzte Änderung: Sa, 05.12.2026, 20:27h",
+      "quelle_stand": "Letzte Änderung: Sa, 12.12.2026, 18:52h",
       "spiele": [
         {
           "id": "9680596",
@@ -651,6 +651,18 @@
         },
         {
           "platz": 2,
+          "team": "SV Remshalden 4",
+          "spiele": 6,
+          "siege": 4,
+          "unentschieden": 0,
+          "niederlagen": 2,
+          "tore_geschossen": 183,
+          "tore_erhalten": 141,
+          "punkte_plus": 8,
+          "punkte_minus": 4
+        },
+        {
+          "platz": 3,
           "team": "SV Hohenacker-Neustadt 3",
           "spiele": 5,
           "siege": 3,
@@ -662,28 +674,16 @@
           "punkte_minus": 4
         },
         {
-          "platz": 3,
-          "team": "SV Remshalden 4",
-          "spiele": 5,
-          "siege": 3,
-          "unentschieden": 0,
-          "niederlagen": 2,
-          "tore_geschossen": 159,
-          "tore_erhalten": 124,
-          "punkte_plus": 6,
-          "punkte_minus": 4
-        },
-        {
           "platz": 4,
-          "team": "TSF Welzheim 2",
-          "spiele": 5,
+          "team": "KSG Gerlingen",
+          "spiele": 6,
           "siege": 2,
           "unentschieden": 0,
-          "niederlagen": 3,
-          "tore_geschossen": 132,
-          "tore_erhalten": 148,
+          "niederlagen": 4,
+          "tore_geschossen": 149,
+          "tore_erhalten": 167,
           "punkte_plus": 4,
-          "punkte_minus": 6
+          "punkte_minus": 8
         },
         {
           "platz": 5,
@@ -699,13 +699,13 @@
         },
         {
           "platz": 6,
-          "team": "KSG Gerlingen",
+          "team": "TSF Welzheim 2",
           "spiele": 6,
           "siege": 2,
           "unentschieden": 0,
           "niederlagen": 4,
           "tore_geschossen": 149,
-          "tore_erhalten": 167,
+          "tore_erhalten": 172,
           "punkte_plus": 4,
           "punkte_minus": 8
         },
@@ -864,8 +864,8 @@
           "uhrzeit_bekannt": true,
           "heim": true,
           "gegner": "SF Schwaikheim 2",
-          "tore_eigene": null,
-          "tore_gegner": null,
+          "tore_eigene": 17,
+          "tore_gegner": 28,
           "halle": "Flatow-Sporthalle, Gingener Straße 21, 70327 Stuttgart-Wangen",
           "schiedsrichter": "Baumann,Prasch",
           "sequence": 0,

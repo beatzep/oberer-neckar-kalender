@@ -14677,5 +14677,893 @@
    }
   ],
   "zuschauer": 60
+ },
+ "3579713": {
+  "ereignisse": [
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Noel Reibstein",
+    "nr": "2",
+    "s": 184,
+    "stand": [
+     0,
+     1
+    ]
+   },
+   {
+    "art": "verwarnung",
+    "eigen": false,
+    "nr": "15",
+    "s": 241
+   },
+   {
+    "art": "siebenmeter",
+    "eigen": true,
+    "name": "Jan Billner",
+    "nr": "10",
+    "s": 277,
+    "stand": [
+     0,
+     2
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Jakob Hoffmann",
+    "nr": "25",
+    "s": 366,
+    "stand": [
+     0,
+     3
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "17",
+    "s": 376,
+    "stand": [
+     1,
+     3
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Lukas Rueckle",
+    "nr": "4",
+    "s": 425,
+    "stand": [
+     1,
+     4
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "17",
+    "s": 545,
+    "stand": [
+     2,
+     4
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Jakob Hoffmann",
+    "nr": "25",
+    "s": 603,
+    "stand": [
+     2,
+     5
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "11",
+    "s": 636,
+    "stand": [
+     3,
+     5
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "11",
+    "s": 752,
+    "stand": [
+     4,
+     5
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Jakob Hoffmann",
+    "nr": "25",
+    "s": 785,
+    "stand": [
+     4,
+     6
+    ]
+   },
+   {
+    "art": "verwarnung",
+    "eigen": true,
+    "name": "Tobias Rupp",
+    "nr": "90",
+    "s": 826
+   },
+   {
+    "art": "siebenmeter",
+    "eigen": false,
+    "nr": "8",
+    "s": 835,
+    "stand": [
+     5,
+     6
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Lukas Rueckle",
+    "nr": "4",
+    "s": 852,
+    "stand": [
+     5,
+     7
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "27",
+    "s": 903,
+    "stand": [
+     6,
+     7
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Marin Biljeskovic",
+    "nr": "58",
+    "s": 932,
+    "stand": [
+     6,
+     8
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Jakob Hoffmann",
+    "nr": "25",
+    "s": 981,
+    "stand": [
+     6,
+     9
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Jakob Hoffmann",
+    "nr": "25",
+    "s": 1008,
+    "stand": [
+     6,
+     10
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Jan Billner",
+    "nr": "10",
+    "s": 1044,
+    "stand": [
+     6,
+     11
+    ]
+   },
+   {
+    "art": "auszeit",
+    "eigen": false,
+    "s": 1046
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "14",
+    "s": 1073,
+    "stand": [
+     7,
+     11
+    ]
+   },
+   {
+    "art": "siebenmeter",
+    "eigen": true,
+    "name": "Jan Billner",
+    "nr": "10",
+    "s": 1126,
+    "stand": [
+     7,
+     12
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Jan Billner",
+    "nr": "10",
+    "s": 1164,
+    "stand": [
+     7,
+     13
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "22",
+    "s": 1191,
+    "stand": [
+     8,
+     13
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Jan Billner",
+    "nr": "10",
+    "s": 1302,
+    "stand": [
+     8,
+     14
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "15",
+    "s": 1327,
+    "stand": [
+     9,
+     14
+    ]
+   },
+   {
+    "art": "zeitstrafe",
+    "eigen": false,
+    "nr": "24",
+    "s": 1342
+   },
+   {
+    "art": "siebenmeter_fehl",
+    "eigen": true,
+    "name": "Jan Billner",
+    "nr": "10",
+    "s": 1343
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Jan Billner",
+    "nr": "10",
+    "s": 1403,
+    "stand": [
+     9,
+     15
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "8",
+    "s": 1432,
+    "stand": [
+     10,
+     15
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Laurin Raab",
+    "nr": "11",
+    "s": 1454,
+    "stand": [
+     10,
+     16
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "8",
+    "s": 1487,
+    "stand": [
+     11,
+     16
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Jona Bastian",
+    "nr": "69",
+    "s": 1496,
+    "stand": [
+     11,
+     17
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "17",
+    "s": 1510,
+    "stand": [
+     12,
+     17
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Laurin Raab",
+    "nr": "11",
+    "s": 1572,
+    "stand": [
+     12,
+     18
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Ole Krauter",
+    "nr": "55",
+    "s": 1654,
+    "stand": [
+     12,
+     19
+    ]
+   },
+   {
+    "art": "zeitstrafe",
+    "eigen": true,
+    "name": "Simon Bächle",
+    "nr": "18",
+    "s": 1723
+   },
+   {
+    "art": "auszeit",
+    "eigen": true,
+    "s": 1771
+   },
+   {
+    "art": "zeitstrafe",
+    "eigen": true,
+    "name": "Tobias Rupp",
+    "nr": "90",
+    "s": 1798
+   },
+   {
+    "art": "siebenmeter",
+    "eigen": false,
+    "nr": "8",
+    "s": 1800,
+    "stand": [
+     13,
+     19
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "17",
+    "s": 1812,
+    "stand": [
+     14,
+     19
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Ole Krauter",
+    "nr": "55",
+    "s": 1836,
+    "stand": [
+     14,
+     20
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Noel Reibstein",
+    "nr": "2",
+    "s": 1877,
+    "stand": [
+     14,
+     21
+    ]
+   },
+   {
+    "art": "zeitstrafe",
+    "eigen": false,
+    "nr": "24",
+    "s": 1945
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Laurin Raab",
+    "nr": "11",
+    "s": 1959,
+    "stand": [
+     14,
+     22
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "11",
+    "s": 2058,
+    "stand": [
+     15,
+     22
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "14",
+    "s": 2100,
+    "stand": [
+     16,
+     22
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Laurin Raab",
+    "nr": "11",
+    "s": 2124,
+    "stand": [
+     16,
+     23
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "17",
+    "s": 2156,
+    "stand": [
+     17,
+     23
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Noel Reibstein",
+    "nr": "2",
+    "s": 2180,
+    "stand": [
+     17,
+     24
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "21",
+    "s": 2198,
+    "stand": [
+     18,
+     24
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "14",
+    "s": 2312,
+    "stand": [
+     19,
+     24
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Noel Reibstein",
+    "nr": "2",
+    "s": 2344,
+    "stand": [
+     19,
+     25
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "15",
+    "s": 2381,
+    "stand": [
+     20,
+     25
+    ]
+   },
+   {
+    "art": "zeitstrafe",
+    "eigen": true,
+    "name": "Manuel Grauer",
+    "nr": "32",
+    "s": 2381
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Ole Krauter",
+    "nr": "55",
+    "s": 2429,
+    "stand": [
+     20,
+     26
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "8",
+    "s": 2459,
+    "stand": [
+     21,
+     26
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "14",
+    "s": 2497,
+    "stand": [
+     22,
+     26
+    ]
+   },
+   {
+    "art": "auszeit",
+    "eigen": true,
+    "s": 2502
+   },
+   {
+    "art": "siebenmeter",
+    "eigen": true,
+    "name": "Jan Billner",
+    "nr": "10",
+    "s": 2535,
+    "stand": [
+     22,
+     27
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "8",
+    "s": 2569,
+    "stand": [
+     23,
+     27
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "15",
+    "s": 2600,
+    "stand": [
+     24,
+     27
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Simon Bächle",
+    "nr": "18",
+    "s": 2650,
+    "stand": [
+     24,
+     28
+    ]
+   },
+   {
+    "art": "siebenmeter",
+    "eigen": true,
+    "name": "Jan Billner",
+    "nr": "10",
+    "s": 2788,
+    "stand": [
+     24,
+     29
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Noel Reibstein",
+    "nr": "2",
+    "s": 2903,
+    "stand": [
+     24,
+     30
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Jakob Hoffmann",
+    "nr": "25",
+    "s": 2954,
+    "stand": [
+     24,
+     31
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Simon Bächle",
+    "nr": "18",
+    "s": 2989,
+    "stand": [
+     24,
+     32
+    ]
+   },
+   {
+    "art": "auszeit",
+    "eigen": false,
+    "s": 2991
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "17",
+    "s": 3015,
+    "stand": [
+     25,
+     32
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "17",
+    "s": 3086,
+    "stand": [
+     26,
+     32
+    ]
+   },
+   {
+    "art": "zeitstrafe",
+    "eigen": false,
+    "nr": "14",
+    "s": 3090
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Laurin Raab",
+    "nr": "11",
+    "s": 3107,
+    "stand": [
+     26,
+     33
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "17",
+    "s": 3135,
+    "stand": [
+     27,
+     33
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Lukas Rueckle",
+    "nr": "4",
+    "s": 3149,
+    "stand": [
+     27,
+     34
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "17",
+    "s": 3179,
+    "stand": [
+     28,
+     34
+    ]
+   },
+   {
+    "art": "siebenmeter",
+    "eigen": true,
+    "name": "Jan Billner",
+    "nr": "10",
+    "s": 3209,
+    "stand": [
+     28,
+     35
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Jakob Hoffmann",
+    "nr": "25",
+    "s": 3282,
+    "stand": [
+     28,
+     36
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "21",
+    "s": 3365,
+    "stand": [
+     29,
+     36
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Ole Krauter",
+    "nr": "55",
+    "s": 3456,
+    "stand": [
+     29,
+     37
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "11",
+    "s": 3486,
+    "stand": [
+     30,
+     37
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Marin Biljeskovic",
+    "nr": "58",
+    "s": 3506,
+    "stand": [
+     30,
+     38
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "27",
+    "s": 3537,
+    "stand": [
+     31,
+     38
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "17",
+    "s": 3589,
+    "stand": [
+     32,
+     38
+    ]
+   }
+  ],
+  "kader": [
+   {
+    "name": "Sebastian Engler",
+    "nr": "1"
+   },
+   {
+    "name": "Noel Reibstein",
+    "nr": "2"
+   },
+   {
+    "name": "Lukas Rueckle",
+    "nr": "4"
+   },
+   {
+    "name": "Marc Bayer",
+    "nr": "8"
+   },
+   {
+    "name": "Jan Billner",
+    "nr": "10"
+   },
+   {
+    "name": "Laurin Raab",
+    "nr": "11"
+   },
+   {
+    "name": "Marvin Frech",
+    "nr": "12"
+   },
+   {
+    "name": "Jakob Ringler",
+    "nr": "13"
+   },
+   {
+    "name": "Simon Bächle",
+    "nr": "18"
+   },
+   {
+    "name": "Jakob Hoffmann",
+    "nr": "25"
+   },
+   {
+    "name": "Manuel Grauer",
+    "nr": "32"
+   },
+   {
+    "name": "Tim Burkhardt",
+    "nr": "46"
+   },
+   {
+    "name": "Ole Krauter",
+    "nr": "55"
+   },
+   {
+    "name": "Marin Biljeskovic",
+    "nr": "58"
+   },
+   {
+    "name": "Jona Bastian",
+    "nr": "69"
+   },
+   {
+    "name": "Tobias Rupp (9->90)",
+    "nr": "90"
+   }
+  ],
+  "zuschauer": 50
  }
 }
