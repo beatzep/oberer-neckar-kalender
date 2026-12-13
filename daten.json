@@ -2,7 +2,7 @@
   "verein": "HSG Oberer Neckar",
   "saison": "26/27",
   "saison_abgeschlossen": false,
-  "geholt_am": "2026-12-12T18:13:09",
+  "geholt_am": "2026-12-13T04:16:45",
   "teams": {
     "herren1": {
       "name": "Herren",
@@ -11,7 +11,7 @@
       "datei": "herren1.ics",
       "liga": "Männer Bezirksoberliga",
       "bereich": "Stuttgart-Rems-Murr",
-      "quelle_stand": "Letzte Änderung: Sa, 12.12.2026, 18:23h",
+      "quelle_stand": "Letzte Änderung: Sa, 12.12.2026, 19:27h",
       "spiele": [
         {
           "id": "9677971",
@@ -167,7 +167,7 @@
           "tore_eigene": 38,
           "tore_gegner": 32,
           "halle": "Stegwiesenhalle, Stegwiesenweg 1, 73630 Remshalden-Geradstetten",
-          "schiedsrichter": "Obrock",
+          "schiedsrichter": "",
           "sequence": 0,
           "bericht_id": "3579713",
           "halbzeit_eigene": 19,
@@ -478,26 +478,26 @@
         {
           "platz": 10,
           "team": "TSV Schmiden 1902 3",
-          "spiele": 11,
+          "spiele": 12,
           "siege": 2,
-          "unentschieden": 1,
+          "unentschieden": 2,
           "niederlagen": 8,
-          "tore_geschossen": 331,
-          "tore_erhalten": 382,
-          "punkte_plus": 5,
-          "punkte_minus": 17
+          "tore_geschossen": 357,
+          "tore_erhalten": 408,
+          "punkte_plus": 6,
+          "punkte_minus": 18
         },
         {
           "platz": 11,
           "team": "TSF Ditzingen 2",
-          "spiele": 9,
+          "spiele": 10,
           "siege": 1,
-          "unentschieden": 0,
+          "unentschieden": 1,
           "niederlagen": 8,
-          "tore_geschossen": 226,
-          "tore_erhalten": 304,
-          "punkte_plus": 2,
-          "punkte_minus": 16
+          "tore_geschossen": 252,
+          "tore_erhalten": 330,
+          "punkte_plus": 3,
+          "punkte_minus": 17
         },
         {
           "platz": 12,
@@ -743,7 +743,7 @@
       "datei": "damen.ics",
       "liga": "Frauen-Landesliga Staffel 2",
       "bereich": "Baden-Württembergischer Handball-Verband",
-      "quelle_stand": "Letzte Änderung: So, 06.12.2026, 17:24h",
+      "quelle_stand": "Letzte Änderung: Sa, 12.12.2026, 19:24h",
       "spiele": [
         {
           "id": "9419631",
@@ -864,14 +864,14 @@
           "uhrzeit_bekannt": true,
           "heim": true,
           "gegner": "SF Schwaikheim 2",
-          "tore_eigene": 17,
+          "tore_eigene": 18,
           "tore_gegner": 28,
           "halle": "Flatow-Sporthalle, Gingener Straße 21, 70327 Stuttgart-Wangen",
-          "schiedsrichter": "Baumann,Prasch",
+          "schiedsrichter": "",
           "sequence": 0,
-          "bericht_id": null,
-          "halbzeit_eigene": null,
-          "halbzeit_gegner": null
+          "bericht_id": "3579889",
+          "halbzeit_eigene": 9,
+          "halbzeit_gegner": 15
         },
         {
           "id": "9419786",
@@ -1006,13 +1006,13 @@
         {
           "platz": 1,
           "team": "SF Schwaikheim 2",
-          "spiele": 7,
-          "siege": 7,
+          "spiele": 8,
+          "siege": 8,
           "unentschieden": 0,
           "niederlagen": 0,
-          "tore_geschossen": 190,
-          "tore_erhalten": 156,
-          "punkte_plus": 14,
+          "tore_geschossen": 218,
+          "tore_erhalten": 174,
+          "punkte_plus": 16,
           "punkte_minus": 0
         },
         {
@@ -1041,18 +1041,6 @@
         },
         {
           "platz": 4,
-          "team": "TSV Alfdorf/Lorch/Waldhausen",
-          "spiele": 6,
-          "siege": 3,
-          "unentschieden": 1,
-          "niederlagen": 2,
-          "tore_geschossen": 170,
-          "tore_erhalten": 159,
-          "punkte_plus": 7,
-          "punkte_minus": 5
-        },
-        {
-          "platz": null,
           "team": "HC Oppenweiler/Backnang",
           "spiele": 6,
           "siege": 3,
@@ -1062,6 +1050,18 @@
           "tore_erhalten": 157,
           "punkte_plus": 7,
           "punkte_minus": 5
+        },
+        {
+          "platz": 5,
+          "team": "TSV Alfdorf/Lorch/Waldhausen",
+          "spiele": 7,
+          "siege": 3,
+          "unentschieden": 1,
+          "niederlagen": 3,
+          "tore_geschossen": 196,
+          "tore_erhalten": 186,
+          "punkte_plus": 7,
+          "punkte_minus": 7
         },
         {
           "platz": 6,
@@ -1077,6 +1077,18 @@
         },
         {
           "platz": 7,
+          "team": "SV Fellbach",
+          "spiele": 7,
+          "siege": 2,
+          "unentschieden": 0,
+          "niederlagen": 5,
+          "tore_geschossen": 185,
+          "tore_erhalten": 205,
+          "punkte_plus": 4,
+          "punkte_minus": 10
+        },
+        {
+          "platz": 8,
           "team": "SG Weissach im Tal",
           "spiele": 6,
           "siege": 1,
@@ -1088,28 +1100,16 @@
           "punkte_minus": 9
         },
         {
-          "platz": 8,
-          "team": "SV Fellbach",
-          "spiele": 6,
-          "siege": 1,
-          "unentschieden": 0,
-          "niederlagen": 5,
-          "tore_geschossen": 158,
-          "tore_erhalten": 179,
-          "punkte_plus": 2,
-          "punkte_minus": 10
-        },
-        {
           "platz": 9,
           "team": "HSG Oberer Neckar",
-          "spiele": 7,
+          "spiele": 8,
           "siege": 0,
           "unentschieden": 1,
-          "niederlagen": 6,
-          "tore_geschossen": 158,
-          "tore_erhalten": 200,
+          "niederlagen": 7,
+          "tore_geschossen": 176,
+          "tore_erhalten": 228,
           "punkte_plus": 1,
-          "punkte_minus": 13
+          "punkte_minus": 15
         }
       ],
       "aenderungen": []
