@@ -2,7 +2,7 @@
   "verein": "HSG Oberer Neckar",
   "saison": "26/27",
   "saison_abgeschlossen": false,
-  "geholt_am": "2026-12-13T04:16:45",
+  "geholt_am": "2026-12-13T17:43:01",
   "teams": {
     "herren1": {
       "name": "Herren",
@@ -11,7 +11,7 @@
       "datei": "herren1.ics",
       "liga": "Männer Bezirksoberliga",
       "bereich": "Stuttgart-Rems-Murr",
-      "quelle_stand": "Letzte Änderung: Sa, 12.12.2026, 19:27h",
+      "quelle_stand": "Letzte Änderung: So, 13.12.2026, 18:28h",
       "spiele": [
         {
           "id": "9677971",
@@ -370,38 +370,38 @@
         {
           "platz": 1,
           "team": "HandballTeam Heckengäu",
-          "spiele": 11,
-          "siege": 10,
+          "spiele": 12,
+          "siege": 11,
           "unentschieden": 0,
           "niederlagen": 1,
-          "tore_geschossen": 356,
-          "tore_erhalten": 269,
-          "punkte_plus": 20,
+          "tore_geschossen": 385,
+          "tore_erhalten": 293,
+          "punkte_plus": 22,
           "punkte_minus": 2
         },
         {
           "platz": 2,
           "team": "SG Schorndorf 1846",
-          "spiele": 10,
-          "siege": 9,
+          "spiele": 11,
+          "siege": 10,
           "unentschieden": 1,
           "niederlagen": 0,
-          "tore_geschossen": 321,
-          "tore_erhalten": 257,
-          "punkte_plus": 19,
+          "tore_geschossen": 345,
+          "tore_erhalten": 280,
+          "punkte_plus": 21,
           "punkte_minus": 1
         },
         {
           "platz": 3,
           "team": "TV Oeffingen 1897 2",
-          "spiele": 9,
+          "spiele": 10,
           "siege": 6,
           "unentschieden": 2,
-          "niederlagen": 1,
-          "tore_geschossen": 297,
-          "tore_erhalten": 234,
+          "niederlagen": 2,
+          "tore_geschossen": 320,
+          "tore_erhalten": 258,
           "punkte_plus": 14,
-          "punkte_minus": 4
+          "punkte_minus": 6
         },
         {
           "platz": 4,
@@ -442,14 +442,14 @@
         {
           "platz": 7,
           "team": "1. Heubacher Handballverein",
-          "spiele": 8,
+          "spiele": 9,
           "siege": 4,
           "unentschieden": 1,
-          "niederlagen": 3,
-          "tore_geschossen": 214,
-          "tore_erhalten": 222,
+          "niederlagen": 4,
+          "tore_geschossen": 238,
+          "tore_erhalten": 251,
           "punkte_plus": 9,
-          "punkte_minus": 7
+          "punkte_minus": 9
         },
         {
           "platz": 8,
@@ -521,7 +521,7 @@
       "datei": "herren2.ics",
       "liga": "Männer 3. Bezirksklasse",
       "bereich": "Stuttgart-Rems-Murr",
-      "quelle_stand": "Letzte Änderung: Sa, 12.12.2026, 18:52h",
+      "quelle_stand": "Letzte Änderung: So, 13.12.2026, 18:19h",
       "spiele": [
         {
           "id": "9680596",
@@ -664,41 +664,29 @@
         {
           "platz": 3,
           "team": "SV Hohenacker-Neustadt 3",
-          "spiele": 5,
+          "spiele": 6,
           "siege": 3,
           "unentschieden": 0,
-          "niederlagen": 2,
-          "tore_geschossen": 142,
-          "tore_erhalten": 145,
+          "niederlagen": 3,
+          "tore_geschossen": 175,
+          "tore_erhalten": 183,
           "punkte_plus": 6,
-          "punkte_minus": 4
+          "punkte_minus": 6
         },
         {
           "platz": 4,
           "team": "KSG Gerlingen",
-          "spiele": 6,
-          "siege": 2,
+          "spiele": 7,
+          "siege": 3,
           "unentschieden": 0,
           "niederlagen": 4,
-          "tore_geschossen": 149,
-          "tore_erhalten": 167,
-          "punkte_plus": 4,
+          "tore_geschossen": 187,
+          "tore_erhalten": 200,
+          "punkte_plus": 6,
           "punkte_minus": 8
         },
         {
           "platz": 5,
-          "team": "MTV Stuttgart 4",
-          "spiele": 6,
-          "siege": 2,
-          "unentschieden": 0,
-          "niederlagen": 4,
-          "tore_geschossen": 181,
-          "tore_erhalten": 193,
-          "punkte_plus": 4,
-          "punkte_minus": 8
-        },
-        {
-          "platz": 6,
           "team": "TSF Welzheim 2",
           "spiele": 6,
           "siege": 2,
@@ -706,6 +694,18 @@
           "niederlagen": 4,
           "tore_geschossen": 149,
           "tore_erhalten": 172,
+          "punkte_plus": 4,
+          "punkte_minus": 8
+        },
+        {
+          "platz": 6,
+          "team": "MTV Stuttgart 4",
+          "spiele": 6,
+          "siege": 2,
+          "unentschieden": 0,
+          "niederlagen": 4,
+          "tore_geschossen": 181,
+          "tore_erhalten": 193,
           "punkte_plus": 4,
           "punkte_minus": 8
         },
@@ -743,7 +743,7 @@
       "datei": "damen.ics",
       "liga": "Frauen-Landesliga Staffel 2",
       "bereich": "Baden-Württembergischer Handball-Verband",
-      "quelle_stand": "Letzte Änderung: Sa, 12.12.2026, 19:24h",
+      "quelle_stand": "Letzte Änderung: So, 13.12.2026, 17:29h",
       "spiele": [
         {
           "id": "9419631",
@@ -1017,27 +1017,27 @@
         },
         {
           "platz": 2,
-          "team": "SV Leonberg/Eltingen 2",
-          "spiele": 7,
+          "team": "SG Weinstadt 2",
+          "spiele": 8,
           "siege": 5,
-          "unentschieden": 0,
+          "unentschieden": 1,
           "niederlagen": 2,
-          "tore_geschossen": 212,
-          "tore_erhalten": 190,
-          "punkte_plus": 10,
-          "punkte_minus": 4
+          "tore_geschossen": 221,
+          "tore_erhalten": 208,
+          "punkte_plus": 11,
+          "punkte_minus": 5
         },
         {
           "platz": 3,
-          "team": "SG Weinstadt 2",
-          "spiele": 7,
-          "siege": 4,
-          "unentschieden": 1,
-          "niederlagen": 2,
-          "tore_geschossen": 198,
-          "tore_erhalten": 187,
-          "punkte_plus": 9,
-          "punkte_minus": 5
+          "team": "SV Leonberg/Eltingen 2",
+          "spiele": 8,
+          "siege": 5,
+          "unentschieden": 0,
+          "niederlagen": 3,
+          "tore_geschossen": 233,
+          "tore_erhalten": 213,
+          "punkte_plus": 10,
+          "punkte_minus": 6
         },
         {
           "platz": 4,
