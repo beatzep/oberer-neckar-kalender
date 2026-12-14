@@ -2,7 +2,7 @@
   "verein": "HSG Oberer Neckar",
   "saison": "26/27",
   "saison_abgeschlossen": false,
-  "geholt_am": "2026-12-14T03:42:18",
+  "geholt_am": "2026-12-14T19:15:40",
   "teams": {
     "herren1": {
       "name": "Herren",
@@ -743,7 +743,7 @@
       "datei": "damen.ics",
       "liga": "Frauen-Landesliga Staffel 2",
       "bereich": "Baden-Württembergischer Handball-Verband",
-      "quelle_stand": "Letzte Änderung: So, 13.12.2026, 19:22h",
+      "quelle_stand": "Letzte Änderung: Mo, 14.12.2026, 14:38h",
       "spiele": [
         {
           "id": "9419631",
