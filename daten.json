@@ -2,7 +2,7 @@
   "verein": "HSG Oberer Neckar",
   "saison": "26/27",
   "saison_abgeschlossen": false,
-  "geholt_am": "2026-12-14T19:15:40",
+  "geholt_am": "2026-12-15T23:06:05",
   "teams": {
     "herren1": {
       "name": "Herren",
@@ -883,7 +883,7 @@
           "tore_eigene": null,
           "tore_gegner": null,
           "halle": "Fritz-Ulrich-Halle, Badstraße 24, 71409 Schwaikheim",
-          "schiedsrichter": "",
+          "schiedsrichter": "Köhle,Köhle",
           "sequence": 0,
           "bericht_id": null,
           "halbzeit_eigene": null,
