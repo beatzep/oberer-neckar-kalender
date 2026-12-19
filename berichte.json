@@ -16185,5 +16185,701 @@
    }
   ],
   "zuschauer": 50
+ },
+ "3585381": {
+  "ereignisse": [
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "6",
+    "s": 149,
+    "stand": [
+     1,
+     0
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "8",
+    "s": 227,
+    "stand": [
+     2,
+     0
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Andrea Lindermayr",
+    "nr": "17",
+    "s": 311,
+    "stand": [
+     2,
+     1
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "23",
+    "s": 330,
+    "stand": [
+     3,
+     1
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "6",
+    "s": 391,
+    "stand": [
+     4,
+     1
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "13",
+    "s": 454,
+    "stand": [
+     5,
+     1
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "6",
+    "s": 498,
+    "stand": [
+     6,
+     1
+    ]
+   },
+   {
+    "art": "auszeit",
+    "eigen": true,
+    "s": 503
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Andrea Lindermayr",
+    "nr": "17",
+    "s": 530,
+    "stand": [
+     6,
+     2
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "24",
+    "s": 618,
+    "stand": [
+     7,
+     2
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "8",
+    "s": 717,
+    "stand": [
+     8,
+     2
+    ]
+   },
+   {
+    "art": "siebenmeter",
+    "eigen": true,
+    "name": "Andrea Lindermayr",
+    "nr": "17",
+    "s": 768,
+    "stand": [
+     8,
+     3
+    ]
+   },
+   {
+    "art": "verwarnung",
+    "eigen": true,
+    "name": "Laura Eitler",
+    "nr": "10",
+    "s": 788
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "8",
+    "s": 810,
+    "stand": [
+     9,
+     3
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "23",
+    "s": 849,
+    "stand": [
+     10,
+     3
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Carina Janning",
+    "nr": "28",
+    "s": 901,
+    "stand": [
+     10,
+     4
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "24",
+    "s": 922,
+    "stand": [
+     11,
+     4
+    ]
+   },
+   {
+    "art": "siebenmeter_fehl",
+    "eigen": true,
+    "name": "Andrea Lindermayr",
+    "nr": "17",
+    "s": 970
+   },
+   {
+    "art": "verwarnung",
+    "eigen": false,
+    "nr": "24",
+    "s": 995
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "22",
+    "s": 1029,
+    "stand": [
+     12,
+     4
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Laura Eitler",
+    "nr": "10",
+    "s": 1062,
+    "stand": [
+     12,
+     5
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Laura Eitler",
+    "nr": "10",
+    "s": 1117,
+    "stand": [
+     12,
+     6
+    ]
+   },
+   {
+    "art": "zeitstrafe",
+    "eigen": true,
+    "name": "Laura Eitler",
+    "nr": "10",
+    "s": 1197
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "5",
+    "s": 1251,
+    "stand": [
+     13,
+     6
+    ]
+   },
+   {
+    "art": "siebenmeter",
+    "eigen": false,
+    "nr": "8",
+    "s": 1392,
+    "stand": [
+     14,
+     6
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "10",
+    "s": 1450,
+    "stand": [
+     15,
+     6
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "10",
+    "s": 1522,
+    "stand": [
+     16,
+     6
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Michelle Seybold",
+    "nr": "4",
+    "s": 1553,
+    "stand": [
+     16,
+     7
+    ]
+   },
+   {
+    "art": "auszeit",
+    "eigen": false,
+    "s": 1554
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "5",
+    "s": 1572,
+    "stand": [
+     17,
+     7
+    ]
+   },
+   {
+    "art": "verwarnung",
+    "eigen": true,
+    "name": "Katrin Mischke",
+    "nr": "14",
+    "s": 1579
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "44",
+    "s": 1652,
+    "stand": [
+     18,
+     7
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Laura Eitler",
+    "nr": "10",
+    "s": 1676,
+    "stand": [
+     18,
+     8
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "44",
+    "s": 1688,
+    "stand": [
+     19,
+     8
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "13",
+    "s": 1898,
+    "stand": [
+     20,
+     8
+    ]
+   },
+   {
+    "art": "siebenmeter_fehl",
+    "eigen": true,
+    "name": "Andrea Lindermayr",
+    "nr": "17",
+    "s": 1947
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "8",
+    "s": 1986,
+    "stand": [
+     21,
+     8
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Ronja Schick",
+    "nr": "20",
+    "s": 1996,
+    "stand": [
+     21,
+     9
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "13",
+    "s": 2030,
+    "stand": [
+     22,
+     9
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Andrea Lindermayr",
+    "nr": "17",
+    "s": 2068,
+    "stand": [
+     22,
+     10
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "8",
+    "s": 2098,
+    "stand": [
+     23,
+     10
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Laura Eitler",
+    "nr": "10",
+    "s": 2110,
+    "stand": [
+     23,
+     11
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "5",
+    "s": 2145,
+    "stand": [
+     24,
+     11
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Nikoletta Dovridou",
+    "nr": "8",
+    "s": 2175,
+    "stand": [
+     24,
+     12
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "10",
+    "s": 2186,
+    "stand": [
+     25,
+     12
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Laura Eitler",
+    "nr": "10",
+    "s": 2224,
+    "stand": [
+     25,
+     13
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "5",
+    "s": 2273,
+    "stand": [
+     26,
+     13
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "13",
+    "s": 2350,
+    "stand": [
+     27,
+     13
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Ronja Schick",
+    "nr": "20",
+    "s": 2381,
+    "stand": [
+     27,
+     14
+    ]
+   },
+   {
+    "art": "siebenmeter_fehl",
+    "eigen": true,
+    "name": "Andrea Lindermayr",
+    "nr": "17",
+    "s": 2464
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "13",
+    "s": 2489,
+    "stand": [
+     28,
+     14
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Nikoletta Dovridou",
+    "nr": "8",
+    "s": 2528,
+    "stand": [
+     28,
+     15
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "13",
+    "s": 2553,
+    "stand": [
+     29,
+     15
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Nikoletta Dovridou",
+    "nr": "8",
+    "s": 2570,
+    "stand": [
+     29,
+     16
+    ]
+   },
+   {
+    "art": "siebenmeter_fehl",
+    "eigen": true,
+    "name": "Amelie Mischke",
+    "nr": "22",
+    "s": 2656
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Ronja Schick",
+    "nr": "20",
+    "s": 2694,
+    "stand": [
+     29,
+     17
+    ]
+   },
+   {
+    "art": "auszeit",
+    "eigen": false,
+    "s": 2780
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "5",
+    "s": 2811,
+    "stand": [
+     30,
+     17
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "6",
+    "s": 2869,
+    "stand": [
+     31,
+     17
+    ]
+   },
+   {
+    "art": "siebenmeter",
+    "eigen": true,
+    "name": "Katrin Mischke",
+    "nr": "14",
+    "s": 3059,
+    "stand": [
+     31,
+     18
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "6",
+    "s": 3146,
+    "stand": [
+     32,
+     18
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "5",
+    "s": 3212,
+    "stand": [
+     33,
+     18
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Andrea Lindermayr",
+    "nr": "17",
+    "s": 3241,
+    "stand": [
+     33,
+     19
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": false,
+    "nr": "6",
+    "s": 3371,
+    "stand": [
+     34,
+     19
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Katrin Mischke",
+    "nr": "14",
+    "s": 3397,
+    "stand": [
+     34,
+     20
+    ]
+   },
+   {
+    "art": "tor",
+    "eigen": true,
+    "name": "Michelle Seybold",
+    "nr": "4",
+    "s": 3599,
+    "stand": [
+     34,
+     21
+    ]
+   }
+  ],
+  "kader": [
+   {
+    "name": "Michelle Seybold",
+    "nr": "4"
+   },
+   {
+    "name": "Anja Bifulco",
+    "nr": "5"
+   },
+   {
+    "name": "Pia Saschin",
+    "nr": "7"
+   },
+   {
+    "name": "Nikoletta Dovridou",
+    "nr": "8"
+   },
+   {
+    "name": "Laura Eitler",
+    "nr": "10"
+   },
+   {
+    "name": "Saskia Rittner",
+    "nr": "12"
+   },
+   {
+    "name": "Petra Wagner",
+    "nr": "13"
+   },
+   {
+    "name": "Katrin Mischke",
+    "nr": "14"
+   },
+   {
+    "name": "Andrea Lindermayr",
+    "nr": "17"
+   },
+   {
+    "name": "Ronja Schick",
+    "nr": "20"
+   },
+   {
+    "name": "Amelie Mischke",
+    "nr": "22"
+   },
+   {
+    "name": "Carina Janning",
+    "nr": "28"
+   }
+  ],
+  "zuschauer": 43
  }
 }

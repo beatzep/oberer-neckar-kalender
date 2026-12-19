@@ -2,7 +2,7 @@
   "verein": "HSG Oberer Neckar",
   "saison": "26/27",
   "saison_abgeschlossen": false,
-  "geholt_am": "2026-12-19T09:13:43",
+  "geholt_am": "2026-12-19T16:55:05",
   "teams": {
     "herren1": {
       "name": "Herren",
@@ -11,7 +11,7 @@
       "datei": "herren1.ics",
       "liga": "Männer Bezirksoberliga",
       "bereich": "Stuttgart-Rems-Murr",
-      "quelle_stand": "Letzte Änderung: Do, 17.12.2026, 13:28h",
+      "quelle_stand": "Letzte Änderung: Sa, 19.12.2026, 13:45h",
       "spiele": [
         {
           "id": "9677971",
@@ -394,13 +394,13 @@
         {
           "platz": 3,
           "team": "TV Oeffingen 1897 2",
-          "spiele": 10,
-          "siege": 6,
+          "spiele": 11,
+          "siege": 7,
           "unentschieden": 2,
           "niederlagen": 2,
-          "tore_geschossen": 320,
-          "tore_erhalten": 258,
-          "punkte_plus": 14,
+          "tore_geschossen": 352,
+          "tore_erhalten": 282,
+          "punkte_plus": 16,
           "punkte_minus": 6
         },
         {
@@ -454,14 +454,14 @@
         {
           "platz": 8,
           "team": "HSG Bargau/Bettringen 2",
-          "spiele": 11,
+          "spiele": 12,
           "siege": 4,
           "unentschieden": 0,
-          "niederlagen": 7,
-          "tore_geschossen": 276,
-          "tore_erhalten": 311,
+          "niederlagen": 8,
+          "tore_geschossen": 300,
+          "tore_erhalten": 343,
           "punkte_plus": 8,
-          "punkte_minus": 14
+          "punkte_minus": 16
         },
         {
           "platz": 9,
@@ -743,7 +743,7 @@
       "datei": "damen.ics",
       "liga": "Frauen-Landesliga Staffel 2",
       "bereich": "Baden-Württembergischer Handball-Verband",
-      "quelle_stand": "Letzte Änderung: Mo, 14.12.2026, 14:38h",
+      "quelle_stand": "Letzte Änderung: Sa, 19.12.2026, 16:53h",
       "spiele": [
         {
           "id": "9419631",
@@ -880,14 +880,14 @@
           "uhrzeit_bekannt": true,
           "heim": false,
           "gegner": "SF Schwaikheim 2",
-          "tore_eigene": null,
-          "tore_gegner": null,
+          "tore_eigene": 21,
+          "tore_gegner": 34,
           "halle": "Fritz-Ulrich-Halle, Badstraße 24, 71409 Schwaikheim",
           "schiedsrichter": "Köhle,Köhle",
           "sequence": 0,
-          "bericht_id": null,
-          "halbzeit_eigene": null,
-          "halbzeit_gegner": null
+          "bericht_id": "3585381",
+          "halbzeit_eigene": 8,
+          "halbzeit_gegner": 19
         },
         {
           "id": "9419811",
@@ -1006,13 +1006,13 @@
         {
           "platz": 1,
           "team": "SF Schwaikheim 2",
-          "spiele": 8,
-          "siege": 8,
+          "spiele": 9,
+          "siege": 9,
           "unentschieden": 0,
           "niederlagen": 0,
-          "tore_geschossen": 218,
-          "tore_erhalten": 174,
-          "punkte_plus": 16,
+          "tore_geschossen": 252,
+          "tore_erhalten": 195,
+          "punkte_plus": 18,
           "punkte_minus": 0
         },
         {
@@ -1042,26 +1042,26 @@
         {
           "platz": 4,
           "team": "TSV Alfdorf/Lorch/Waldhausen",
-          "spiele": 7,
-          "siege": 3,
+          "spiele": 8,
+          "siege": 4,
           "unentschieden": 1,
           "niederlagen": 3,
-          "tore_geschossen": 196,
-          "tore_erhalten": 186,
-          "punkte_plus": 7,
+          "tore_geschossen": 228,
+          "tore_erhalten": 209,
+          "punkte_plus": 9,
           "punkte_minus": 7
         },
         {
-          "platz": null,
+          "platz": 5,
           "team": "HC Oppenweiler/Backnang",
-          "spiele": 7,
+          "spiele": 8,
           "siege": 3,
           "unentschieden": 1,
-          "niederlagen": 3,
-          "tore_geschossen": 185,
-          "tore_erhalten": 193,
+          "niederlagen": 4,
+          "tore_geschossen": 208,
+          "tore_erhalten": 225,
           "punkte_plus": 7,
-          "punkte_minus": 7
+          "punkte_minus": 9
         },
         {
           "platz": 6,
@@ -1102,14 +1102,14 @@
         {
           "platz": 9,
           "team": "HSG Oberer Neckar",
-          "spiele": 8,
+          "spiele": 9,
           "siege": 0,
           "unentschieden": 1,
-          "niederlagen": 7,
-          "tore_geschossen": 176,
-          "tore_erhalten": 228,
+          "niederlagen": 8,
+          "tore_geschossen": 197,
+          "tore_erhalten": 262,
           "punkte_plus": 1,
-          "punkte_minus": 15
+          "punkte_minus": 17
         }
       ],
       "aenderungen": []
