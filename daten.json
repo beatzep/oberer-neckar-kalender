@@ -2,7 +2,7 @@
   "verein": "HSG Oberer Neckar",
   "saison": "26/27",
   "saison_abgeschlossen": false,
-  "geholt_am": "2026-12-19T16:55:05",
+  "geholt_am": "2026-12-19T20:11:17",
   "teams": {
     "herren1": {
       "name": "Herren",
@@ -11,7 +11,7 @@
       "datei": "herren1.ics",
       "liga": "Männer Bezirksoberliga",
       "bereich": "Stuttgart-Rems-Murr",
-      "quelle_stand": "Letzte Änderung: Sa, 19.12.2026, 13:45h",
+      "quelle_stand": "Letzte Änderung: Sa, 19.12.2026, 20:54h",
       "spiele": [
         {
           "id": "9677971",
@@ -180,14 +180,14 @@
           "uhrzeit_bekannt": true,
           "heim": false,
           "gegner": "SG Schorndorf",
-          "tore_eigene": null,
-          "tore_gegner": null,
+          "tore_eigene": 33,
+          "tore_gegner": 44,
           "halle": "Sporthalle Grauhalde, Rehhaldenweg 10, 73614 Schorndorf",
           "schiedsrichter": "Sonn",
           "sequence": 0,
-          "bericht_id": null,
-          "halbzeit_eigene": null,
-          "halbzeit_gegner": null
+          "bericht_id": "3586465",
+          "halbzeit_eigene": 13,
+          "halbzeit_gegner": 22
         },
         {
           "id": "9678321",
@@ -369,6 +369,18 @@
       "tabelle": [
         {
           "platz": 1,
+          "team": "SG Schorndorf 1846",
+          "spiele": 12,
+          "siege": 11,
+          "unentschieden": 1,
+          "niederlagen": 0,
+          "tore_geschossen": 389,
+          "tore_erhalten": 313,
+          "punkte_plus": 23,
+          "punkte_minus": 1
+        },
+        {
+          "platz": 2,
           "team": "HandballTeam Heckengäu",
           "spiele": 12,
           "siege": 11,
@@ -378,18 +390,6 @@
           "tore_erhalten": 293,
           "punkte_plus": 22,
           "punkte_minus": 2
-        },
-        {
-          "platz": 2,
-          "team": "SG Schorndorf 1846",
-          "spiele": 11,
-          "siege": 10,
-          "unentschieden": 1,
-          "niederlagen": 0,
-          "tore_geschossen": 345,
-          "tore_erhalten": 280,
-          "punkte_plus": 21,
-          "punkte_minus": 1
         },
         {
           "platz": 3,
@@ -406,17 +406,29 @@
         {
           "platz": 4,
           "team": "HSG Oberer Neckar",
-          "spiele": 10,
+          "spiele": 11,
           "siege": 5,
           "unentschieden": 3,
-          "niederlagen": 2,
-          "tore_geschossen": 345,
-          "tore_erhalten": 320,
+          "niederlagen": 3,
+          "tore_geschossen": 378,
+          "tore_erhalten": 364,
           "punkte_plus": 13,
-          "punkte_minus": 7
+          "punkte_minus": 9
         },
         {
           "platz": 5,
+          "team": "SF Schwaikheim 2",
+          "spiele": 11,
+          "siege": 5,
+          "unentschieden": 2,
+          "niederlagen": 4,
+          "tore_geschossen": 302,
+          "tore_erhalten": 297,
+          "punkte_plus": 12,
+          "punkte_minus": 10
+        },
+        {
+          "platz": 6,
           "team": "TV Obertürkheim",
           "spiele": 10,
           "siege": 5,
@@ -426,18 +438,6 @@
           "tore_erhalten": 275,
           "punkte_plus": 11,
           "punkte_minus": 9
-        },
-        {
-          "platz": 6,
-          "team": "SF Schwaikheim 2",
-          "spiele": 10,
-          "siege": 4,
-          "unentschieden": 2,
-          "niederlagen": 4,
-          "tore_geschossen": 278,
-          "tore_erhalten": 274,
-          "punkte_plus": 10,
-          "punkte_minus": 10
         },
         {
           "platz": 7,
@@ -466,14 +466,14 @@
         {
           "platz": 9,
           "team": "TSB Schwäbisch Gmünd 2",
-          "spiele": 10,
+          "spiele": 11,
           "siege": 3,
           "unentschieden": 1,
-          "niederlagen": 6,
-          "tore_geschossen": 257,
-          "tore_erhalten": 293,
+          "niederlagen": 7,
+          "tore_geschossen": 280,
+          "tore_erhalten": 317,
           "punkte_plus": 7,
-          "punkte_minus": 13
+          "punkte_minus": 15
         },
         {
           "platz": 10,
@@ -521,7 +521,7 @@
       "datei": "herren2.ics",
       "liga": "Männer 3. Bezirksklasse",
       "bereich": "Stuttgart-Rems-Murr",
-      "quelle_stand": "Letzte Änderung: So, 13.12.2026, 19:21h",
+      "quelle_stand": "Letzte Änderung: Sa, 19.12.2026, 18:24h",
       "spiele": [
         {
           "id": "9680596",
@@ -652,13 +652,13 @@
         {
           "platz": 2,
           "team": "SV Remshalden 4",
-          "spiele": 6,
-          "siege": 4,
+          "spiele": 7,
+          "siege": 5,
           "unentschieden": 0,
           "niederlagen": 2,
-          "tore_geschossen": 183,
-          "tore_erhalten": 141,
-          "punkte_plus": 8,
+          "tore_geschossen": 223,
+          "tore_erhalten": 160,
+          "punkte_plus": 10,
           "punkte_minus": 4
         },
         {
@@ -688,14 +688,14 @@
         {
           "platz": 5,
           "team": "TSF Welzheim 2",
-          "spiele": 6,
+          "spiele": 7,
           "siege": 2,
           "unentschieden": 0,
-          "niederlagen": 4,
-          "tore_geschossen": 149,
-          "tore_erhalten": 172,
+          "niederlagen": 5,
+          "tore_geschossen": 168,
+          "tore_erhalten": 212,
           "punkte_plus": 4,
-          "punkte_minus": 8
+          "punkte_minus": 10
         },
         {
           "platz": 6,
