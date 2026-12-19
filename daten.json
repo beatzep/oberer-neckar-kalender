@@ -2,7 +2,7 @@
   "verein": "HSG Oberer Neckar",
   "saison": "26/27",
   "saison_abgeschlossen": false,
-  "geholt_am": "2026-12-19T20:11:17",
+  "geholt_am": "2026-12-19T23:49:29",
   "teams": {
     "herren1": {
       "name": "Herren",
@@ -11,7 +11,7 @@
       "datei": "herren1.ics",
       "liga": "Männer Bezirksoberliga",
       "bereich": "Stuttgart-Rems-Murr",
-      "quelle_stand": "Letzte Änderung: Sa, 19.12.2026, 20:54h",
+      "quelle_stand": "Letzte Änderung: Sa, 19.12.2026, 21:30h",
       "spiele": [
         {
           "id": "9677971",
@@ -183,7 +183,7 @@
           "tore_eigene": 33,
           "tore_gegner": 44,
           "halle": "Sporthalle Grauhalde, Rehhaldenweg 10, 73614 Schorndorf",
-          "schiedsrichter": "Sonn",
+          "schiedsrichter": "",
           "sequence": 0,
           "bericht_id": "3586465",
           "halbzeit_eigene": 13,
@@ -430,14 +430,14 @@
         {
           "platz": 6,
           "team": "TV Obertürkheim",
-          "spiele": 10,
+          "spiele": 11,
           "siege": 5,
           "unentschieden": 1,
-          "niederlagen": 4,
-          "tore_geschossen": 298,
-          "tore_erhalten": 275,
+          "niederlagen": 5,
+          "tore_geschossen": 317,
+          "tore_erhalten": 303,
           "punkte_plus": 11,
-          "punkte_minus": 9
+          "punkte_minus": 11
         },
         {
           "platz": 7,
@@ -490,13 +490,13 @@
         {
           "platz": 11,
           "team": "TSF Ditzingen 2",
-          "spiele": 10,
-          "siege": 1,
+          "spiele": 11,
+          "siege": 2,
           "unentschieden": 1,
           "niederlagen": 8,
-          "tore_geschossen": 252,
-          "tore_erhalten": 330,
-          "punkte_plus": 3,
+          "tore_geschossen": 280,
+          "tore_erhalten": 349,
+          "punkte_plus": 5,
           "punkte_minus": 17
         },
         {
@@ -883,7 +883,7 @@
           "tore_eigene": 21,
           "tore_gegner": 34,
           "halle": "Fritz-Ulrich-Halle, Badstraße 24, 71409 Schwaikheim",
-          "schiedsrichter": "Köhle,Köhle",
+          "schiedsrichter": "",
           "sequence": 0,
           "bericht_id": "3585381",
           "halbzeit_eigene": 8,
