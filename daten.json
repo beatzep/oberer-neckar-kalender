@@ -2,7 +2,7 @@
   "verein": "HSG Oberer Neckar",
   "saison": "26/27",
   "saison_abgeschlossen": false,
-  "geholt_am": "2027-01-01T11:04:39",
+  "geholt_am": "2027-01-02T10:23:40",
   "teams": {
     "herren1": {
       "name": "Herren",
@@ -199,7 +199,7 @@
           "tore_eigene": null,
           "tore_gegner": null,
           "halle": "Flatow-Sporthalle, Gingener Straße 21, 70327 Stuttgart-Wangen",
-          "schiedsrichter": "",
+          "schiedsrichter": "Mollenkopf",
           "sequence": 0,
           "bericht_id": null,
           "halbzeit_eigene": null,
